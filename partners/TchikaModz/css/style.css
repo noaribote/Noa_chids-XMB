@@ -1,0 +1,269 @@
+/* =============================================================================
+   HTML5 CSS Reset Minified - Eric Meyer
+   ========================================================================== */
+
+html,body,div,span,object,iframe,h1,h2,h3,h4,h5,h6,p,blockquote,pre,abbr,address,cite,code,del,dfn,em,img,ins,kbd,q,samp,small,strong,sub,sup,var,b,i,dl,dt,dd,ol,ul,li,fieldset,form,label,legend,table,caption,tbody,tfoot,thead,tr,th,td,article,aside,canvas,details,figcaption,figure,footer,header,hgroup,menu,nav,section,summary,time,mark,audio,video{margin:0;padding:0;border:0;outline:0;font-size:100%;vertical-align:baseline;background:transparent}
+body{line-height:1}
+article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}
+nav ul{list-style:none}
+blockquote,q{quotes:none}
+blockquote:before,blockquote:after,q:before,q:after{content:none}
+a{margin:0;padding:0;font-size:100%;vertical-align:baseline;background:transparent;text-decoration:none}
+mark{background-color:#ff9;color:#000;font-style:italic;font-weight:bold}
+del{text-decoration:line-through}
+abbr[title],dfn[title]{border-bottom:1px dotted;cursor:help}
+table{border-collapse:collapse;border-spacing:0}
+hr{display:block;height:1px;border:0;border-top:1px solid #ccc;margin:1em 0;padding:0}
+input,select{vertical-align:middle}
+li{list-style:none}
+
+
+/* =============================================================================
+   My CSS
+   ========================================================================== */
+
+/* ---- base ---- */
+
+html,body{ 
+	width:100%;
+	height:100%;
+	background:#333333;
+}
+
+html{
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+body{
+  font:normal 75% Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+canvas{
+  display:block;
+  vertical-align:bottom;
+}
+
+
+/* ---- stats.js ---- */
+
+.count-particles{
+  background: #000022;
+  position: absolute;
+  top: 48px;
+  left: 0;
+  width: 80px;
+  color: #13E8E9;
+  font-size: .8em;
+  text-align: left;
+  text-indent: 4px;
+  line-height: 14px;
+  padding-bottom: 2px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: bold;
+}
+
+.js-count-particles{
+  font-size: 1.1em;
+}
+
+#stats,
+.count-particles{
+  -webkit-user-select: none;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+#stats{
+  border-radius: 3px 3px 0 0;
+  overflow: hidden;
+}
+
+.count-particles{
+  border-radius: 0 0 3px 3px;
+}
+
+
+/* ---- particles.js container ---- */
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+#particles-js{
+  width: 100%;
+  height: 100%;
+  background-color: rgb(0, 0, 0);
+  /* background-color: rgba(0, 0, 0, 0.467); */
+  background-image: url('');
+  background-size: cover;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+
+.FlexCenter213 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.narvetbutton2 {
+  background: transparent;
+  border: 2px solid purple;
+  padding: 15px 100px;
+  width: 600px;
+  height: auto;
+  color: white;
+  cursor: default;
+  position: relative;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  font-size: 30px;
+  font-family: 'Oswald', sans-serif;
+}
+
+.narvetbutton button {
+  background: transparent;
+  border: 1px solid purple;
+  padding: 15px 100px;
+  width: 360px;
+  height: auto;
+  color: white;
+  position: relative;
+  margin-left: 30px;
+  margin-right: 30px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-family: 'Oswald', sans-serif;
+  transition: 0.1s;
+}
+
+.narvetbutton button:hover, .narvetbutton button:focus {
+  border: 1px solid rgba(255, 255, 255, 0.626);
+  box-shadow: 0 0 20px rgb(244, 92, 255);
+  backdrop-filter: blur(2px);
+  border-radius: 10px;
+  transition: 0.1s;
+  cursor: pointer;
+}
+
+#hidden1 {
+  display: block;
+}
+#hidden2 {
+  display: none;
+}
+#hidden3 {
+  display: none;
+}
+#hidden4 {
+  display: none;
+}
+#hidden5 {
+  display: none;
+}
+
+.ClassDiv124 {
+  position: absolute;
+  width: 360px;
+  bottom: -120px;
+  height: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.626);
+  box-shadow: 0 0 20px rgb(244, 92, 255);
+  border-radius: 10px;
+  color: white;
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  animation: ANIMDIV 1s forwards;
+  font-family: 'Oswald', sans-serif;
+}
+
+@keyframes ANIMDIV {
+  0% {opacity: 0; transform: translateY(90px);}
+  100% {opacity: 100%; transform: translateY(0);}
+}
+
+.BTN-DOWNLOAD-PARTN {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  font-family: 'Oswald', sans-serif;
+  user-select: none;
+  padding: 5px 15px;
+  margin: 10px;
+} .BTN-DOWNLOAD-PARTN:hover {
+  cursor: pointer;
+}
+
+.class_div-content-all {
+  position: relative;
+  top: 320px;
+}
+
+@media screen and (max-width:815px) {
+  .FlexCenter213 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .class_div-content-all {
+    position: relative;
+    top: 270px;
+  }
+  .narvetbutton2 {
+    padding: 15px 100px;
+    width: 500px;
+    margin-left: 15px;
+    margin-right: 15px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+  }
+}
+
+@media screen and (max-width:606px) {
+  .narvetbutton2 {
+    transform: scale(0.9);
+  }
+}
+
+@media screen and (max-width:502px) {
+  .narvetbutton2 {
+    transform: scale(0.7);
+  }
+  .narvetbutton {
+    transform: scale(0.8);
+  }
+  .ClassDiv124 {
+    position: absolute;
+    width: 250px;
+    bottom: -120px;
+    height: 100px;
+    border: 1px solid rgba(255, 255, 255, 0.626);
+    box-shadow: 0 0 20px rgb(244, 92, 255);
+    border-radius: 10px;
+  }
+}
+
+@media screen and (max-width:371px) {
+  .narvetbutton2 { 
+    width: 415px;
+  }
+}
+
+@media screen and (max-width:300px) {
+  .class_div-content-all {
+    transform: scale(0.9);
+  }
+}
+
+@media screen and (max-width:269px) {
+  .class_div-content-all {
+    transform: scale(0.8);
+  }
+}

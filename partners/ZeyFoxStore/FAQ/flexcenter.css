@@ -1,0 +1,12 @@
+.FlexCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FlexCenter2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

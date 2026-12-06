@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr-FR" translate="yes">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cssreset.css">
+    <link rel="stylesheet" href="flexcenter.css">
+    <link rel="stylesheet" href="sidebar.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/lozad/dist/lozad.min.js"></script>
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link href="https://cdn.lineicons.com/5.0/lineicons.css" rel="stylesheet" />
+    <title>FAQ - ZeyFox Store</title>
+</head>
+<body>
+    <header>
+        <a href="https://noachidxmb.xyz/ZeyFoxStore" class="logo">
+            <img class="lozad" data-src="img/zeyfox-store.png" alt="">
+            <h2>ZeyFox Store</h2>
+        </a>
+    </header>
+
+    <div id="menu-assombri"></div>
+    <button class="burger-menu" id="burger-menu" onclick="BurgerMenu()"><i class="lni lni-menu-hamburger-1" id="lines"></i><img src="svg/cross.svg" alt="" id="cross"></button>
+    <nav class="sidebar" id="sidebar">
+        <ul class="sidebar-list">
+            <li class="sidebar-item"><a href="index.html" class="sidebar-link">Premiers pas</a></li>
+            <li class="sidebar-item sidebar-item-dropdown"><a href="advanced.html" class="sidebar-link sidebar-link-dropdown">Utilisation avancée</a> <button onclick="OpenCloseSubNav()"><i class="lni lni-chevron-down chevron-dropdown" id="chevron-dropdown" style="color: #6a6a6a;"></i></button></li>
+            <div class="side-bar-dropdown" id="side-bar-dropdown">
+                <li class="sidebar-item"><a href="download.html" class="sidebar-link" style="color: wheat !important;">Téléchargement</a></li>
+                <li class="sidebar-item"><a href="installation.html" class="sidebar-link">Installation</a></li>
+                <li class="sidebar-item"><a href="error-codes.html" class="sidebar-link">Codes d'erreur</a></li>
+            </div>
+        </ul>
+    </nav>
+<!-- 
+    <div class="main-section-right">
+        <section class="section-right">
+            <section>
+                <h1>Téléchargement</h1>
+            </section>
+        
+            <section>
+                <p>Téléchargez le fichier PKG du store lié à votre firmware, CFW ou HFW en <a href="https://noachidxmb.xyz/ZeyFoxStore" target="_blank">cliquant ici.</a></p>
+                <img class="lozad" data-src="img/download-pkg-store.png" alt="Téléchargement du fichier PKG du store">
+                <p>Téléchargez le fichier PKG fix pour faire apparaître le store dans le XMB en <a href="https://noachidxmb.xyz/ZeyFoxStore" target="_blank">cliquant ici.</a></p>
+                <img class="lozad" data-src="img/download-pkg-store-fix.png" alt="Téléchargement du fichier PKG fix">
+            </section>
+            <section id="USB" class="anchor">
+                <h2>Enregistrer sur USB <a href="#USB">#</a></h2>
+                <p>Placez le fichier <span>ZEYFOX_STORE_1.6.2_CFW.pkg</span> ou <span>ZEYFOX_STORE_1.6.2_HFW.pkg</span> à la racine de votre clé USB.</p>
+                <p>C'est-à-dire dans <span>USB:\(placez les fichiers PKG ici)</span>, ensuite procédez à l'<a href="installation.html">installation</a>.</p>
+            </section>
+            <section id="FTP" class="anchor">
+                <h2>Enregistrer via FTP <a href="#FTP">#</a></h2>
+                <img class="lozad" data-src="img/dev_hdd0_filezilla-crop.png" alt="Enregistrement via FTP">
+                <p>Placez le fichier <span>ZEYFOX_STORE_1.6.2_CFW.pkg</span> ou <span>ZEYFOX_STORE_1.6.2_HFW.pkg</span> dans <span>dev_hdd0/</span>.</p>
+                <p>Ensuite, naviguez vers <span>dev_hdd0/packages/</span> et glissez les 2 PKG : <br><span>ZEYFOX_STORE_1.6.2_CFW.pkg</span> ou <span>ZEYFOX_STORE_1.6.2_HFW.pkg</span><br> avec :<br><span>FIX_CFW_ZEYFOX_STORE_(active_dev_blind).pkg</span> ou <span>FIX_HFW_ZEYFOX_STORE.pkg</span>.</p>
+                <img class="lozad" data-src="img/packages_filezilla-crop.png" alt="Enregistrement des PKG via FTP">
+                <p>Ensuite, procédez à l'<a href="installation.html">installation</a>.</p>
+            </section>
+            <section id="dev_blind" class="anchor">
+                <h2>Activer dev_blind (pour CFW) <a href="#dev_blind">#</a></h2>
+                <p>Téléchargez le fichier PKG et installez-le via <a href="#USB">USB</a> ou <a href="#FTP">FTP</a> pour activer le dev_blind et faire apparaître le store dans le XMB en <a href="https://noachidxmb.xyz/ZeyFoxStore" target="_blank">cliquant ici.</a></p>
+                <img class="lozad" data-src="img/download-dev_blind.png" alt="Télécharger dev_blind">
+                <img class="lozad" data-src="img/dev_blind-xmb.png" alt="dev_blind dans le XMB">
+                <p>Ensuite, lancez cette homebrew et acceptez tout.</p>
+                <img class="lozad" data-src="img/ask-agree-dev_blind1.png" alt="Accepter dev_blind">
+                <img class="lozad" data-src="img/agree-dev_blind2.png" alt="Accepter dev_blind">
+                <img class="lozad" data-src="img/dev_blind-success3.png" alt="Succès dev_blind">
+                <p>Ensuite, vous pouvez installer le <span>FIX_CFW_ZEYFOX_STORE_(active_dev_blind).pkg</span>.</p>
+            </section>
+        </section>
+        
+        <footer>
+            <p>ZeyFox Store 2024 - 2025 ©</p>
+        </footer>
+    </div> -->
+    <div class="main-section-right">
+        <section class="section-right">
+            <section>
+                <h1>Téléchargement</h1>
+            </section>
+        
+            <section>
+                <p>Téléchargez le fichier PKG du store lié à votre firmware, CFW ou HFW en <a href="https://noachidxmb.xyz/ZeyFoxStore" target="_blank">cliquant ici.</a></p>
+                <img class="lozad" data-src="img/download-pkg-store.png" alt="Téléchargement du fichier PKG du store">
+                <p>Téléchargez le fichier PKG fix pour faire apparaître le store dans le XMB en <a href="https://noachidxmb.xyz/ZeyFoxStore" target="_blank">cliquant ici.</a></p>
+                <img class="lozad" data-src="img/download-pkg-store-fix.png" alt="Téléchargement du fichier PKG fix">
+            </section>
+            <section id="USB" class="anchor">
+                <h2>Enregistrer sur USB <a href="#USB">#</a></h2>
+                <p>Placez le fichier <span>ZEYFOX_STORE_1.6.2_CFW.pkg</span> ou <span>ZEYFOX_STORE_1.6.2_HFW.pkg</span> à la racine de votre clé USB.</p>
+                <p>C'est-à-dire dans <span>USB:\(placez les fichiers PKG ici)</span>, ensuite procédez à l'<a href="installation.html">installation</a>.</p>
+            </section>
+            <section id="FTP" class="anchor">
+                <h2>Enregistrer via FTP <a href="#FTP">#</a></h2>
+                <img class="lozad" data-src="img/dev_hdd0_filezilla-crop.png" alt="Enregistrement via FTP">
+                <p>Naviguez vers <span>dev_hdd0/packages/</span> et glissez les 2 PKG : <br><span>ZEYFOX_STORE_1.6.2_CFW.pkg</span> ou <span>ZEYFOX_STORE_1.6.2_HFW.pkg</span><br> avec :<br><span>FIX_CFW_ZEYFOX_STORE_(active_dev_blind).pkg</span> ou <span>FIX_HFW_ZEYFOX_STORE.pkg</span>.</p>
+                <img class="lozad" data-src="img/packages_filezilla-crop.png" alt="Enregistrement des PKG via FTP">
+                <p>Ensuite, procédez à l'<a href="installation.html">installation</a>.</p>
+            </section>
+            <section id="dev_blind" class="anchor">
+                <h2>Activer dev_blind (pour CFW) <a href="#dev_blind">#</a></h2>
+                <p>Téléchargez le fichier PKG et installez-le via <a href="#USB">USB</a> ou <a href="#FTP">FTP</a> pour activer le dev_blind et faire apparaître le store dans le XMB en <a href="https://noachidxmb.xyz/ZeyFoxStore" target="_blank">cliquant ici.</a></p>
+                <img class="lozad" data-src="img/download-dev_blind.png" alt="Télécharger dev_blind">
+                <img class="lozad" data-src="img/dev_blind-xmb.png" alt="dev_blind dans le XMB">
+                <p>Ensuite, lancez cette homebrew et acceptez tout.</p>
+                <img class="lozad" data-src="img/ask-agree-dev_blind1.png" alt="Accepter dev_blind">
+                <img class="lozad" data-src="img/agree-dev_blind2.png" alt="Accepter dev_blind">
+                <img class="lozad" data-src="img/dev_blind-success3.png" alt="Succès dev_blind">
+                <p>Ensuite, vous pouvez installer le <span>FIX_CFW_ZEYFOX_STORE_(active_dev_blind).pkg</span>.</p>
+            </section>
+        </section>
+        
+        <footer>
+            <p>ZeyFox Store 2024 - 2025 ©</p>
+        </footer>
+    </div>
+ 
+    <div id="fullpage" onclick="this.style.display='none';"></div>
+    <script src="lozad.js" defer></script>
+</body>
+</html>
