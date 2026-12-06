@@ -1,0 +1,55 @@
+# Errors
+ErrorDocument 403 /error/403.html
+ErrorDocument 404 /error/404.html
+ErrorDocument 429 /error/429.html
+ErrorDocument 500 /error/500.html
+ErrorDocument 502 /error/502.html
+ErrorDocument 503 /error/503.html
+ErrorDocument 504 /error/504.html
+
+# Besoins
+Redirect permanent /discord https://discord.gg/srRD8AejcZ
+Redirect permanent /PS3/favicon.ico https://noachidxmb.xyz/favicon.ico
+Redirect permanent /PS4/favicon.ico https://noachidxmb.xyz/favicon.ico
+Redirect permanent /X360/favicon.ico https://noachidxmb.xyz/favicon.ico
+Redirect permanent /PS3/index/index.html https://noachidxmb.xyz/PS3/index.php
+Redirect permanent /PS4/index/index.html https://noachidxmb.xyz/PS4/index.php
+Redirect permanent /X360/index/index.html https://noachidxmb.xyz/X360/index.php
+
+# Partenaires
+Redirect permanent /cyprusv https://discord.gg/9SJWQFVUwn
+Redirect permanent /REV-discordlink https://discord.gg/refive
+Redirect permanent /GTA-REV https://noachidxmb.xyz/partners/REV/index.php
+Redirect permanent /ZeyFoxStore https://noachidxmb.xyz/partners/ZeyFoxStore/index.html
+Redirect permanent /ZeyFoxStore-changelogs https://raw.githack.com/ZeyFoxOFF/ZeyFox_Store/master/changelogs_zeyfox_store.html
+Redirect permanent /ZeyFoxStore-faq https://noachidxmb.xyz/partners/ZeyFoxStore/FAQ/index.html
+Redirect permanent /PPPwnUI https://noachidxmb.xyz/partners/PPPwnUI/index.php
+Redirect permanent /python https://noachidxmb.xyz/partners/python/index.php
+
+RewriteEngine On
+# HTTP -> HTTPS
+RewriteCond %{ENV:HTTPS} !on
+RewriteRule (.*) https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# /exemple -> /exemple.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+
+# denied -> 403
+RewriteCond %{REQUEST_URI} ^/(PS3|PS4|PS5|WIIU|X360|32DSXL)/content/@exemple-\1\.php$ [NC]
+RewriteRule .* /error/403.html [R=403,L]
+
+<IfModule mod_rewrite.c>
+    RewriteCond %{QUERY_STRING} (\<|%3C).*script.*(\>|%3E) [NC,OR]
+    RewriteCond %{QUERY_STRING} GLOBALS(=|\[|\%[0-9A-Z]{0,2}) [OR]
+    RewriteCond %{QUERY_STRING} _REQUEST(=|\[|\%[0-9A-Z]{0,2})
+    RewriteRule ^(.*)$ index.php [F,L]
+</IfModule>
+
+# Denieds
+<Limit GET POST>
+    order allow,deny
+    allow from all
+    deny from 86.75.44.63
+    deny from 90.70.253.47
+    deny from 13.79.91.132
+</Limit>
