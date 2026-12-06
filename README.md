@@ -4,7 +4,7 @@
 
 **Site de recherche et de téléchargement de mods.**
 
-![Statut](https://img.shields.io/badge/statut-en%cours-orange)
+![Statut](https://img.shields.io/badge/statut-en%20cours-orange)
 ![Interface](https://img.shields.io/badge/interface-responsive-278B73)
 
 ![Capture version web](image.webp)
