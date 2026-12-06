@@ -1,0 +1,379 @@
+body {
+    background: #242424;
+    background-color: #242424;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-y: hidden;
+    overflow-x: hidden;
+    height: 100vh;
+    color: #c9c9c9;
+}
+
+::selection {
+    background-color: #ea00ff; 
+    color: white; 
+}
+::marker {
+    content: " ";
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background: #1b1b1d;
+    background-color: #1b1b1d;
+    z-index: 99 !important;
+}
+
+header a {
+    text-decoration: none;
+    color: currentColor;
+} header a:hover {
+    cursor: pointer;
+    color: rgb(245, 222, 179);
+}
+
+header a img {
+    width: 40px;
+    height: 40px;
+    border-radius: 3px;
+    margin: 20px 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+} header a h1 {
+    position: fixed;
+    top: 10px;
+    left: 80px;
+    font-size: 23px;
+}
+
+#ACls_responsive {
+    display: none;
+    background-color: #1b1b1d;
+    padding: 10px 15px;
+    border-radius: 4px;
+    border: 1px solid grey;
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    z-index: 99 !important;
+    color: #c9c9c9;
+}
+
+nav {
+    display: block;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(to bottom left, #1b1b1d 70%, #232325 30%);
+    background-color: #1b1b1d;
+    height: calc(100% - 80px);
+    width: 255px;
+    position: fixed;
+    z-index: 99 !important;
+}
+
+.FlexCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FlexCenter2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    padding: 0;
+}
+
+li {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: 245px;
+    position: relative;
+    left: 5px;
+} li::marker {
+    content: " ";
+}
+
+.elt_100 {
+    width: 94%;
+    position: relative;
+    padding: 10px 8px;
+    left: 0;
+    top: 0;
+} .elt_100:hover {
+    background-color: #313133;
+    border-radius: 4px;
+    color: rgb(245, 222, 179);
+}
+
+button.clsAAA {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: transparent;
+    border: none;
+    padding: 11px 15px;
+    z-index: 2;
+    color: rgba(255, 255, 255, 0.24);
+    transform: rotate(0);
+}
+
+.clsAAA.rotated {
+    transform: rotate(90deg);
+}
+
+button.clsAAA:hover {
+    cursor: pointer;
+    background-color: #3f3f41;
+    border-radius: 4px;
+} button.clsAAA:hover ~ .elt_100 {
+    background-color: #313133;
+    border-radius: 4px;
+    color: rgb(245, 222, 179);
+}
+
+.SuiteLI {
+    display: none;
+    position: relative;
+    top: 0;
+    left: 0;
+    margin-bottom: 25px;
+}
+
+.SuiteLI ol li {
+    margin-top: 15px;
+    width: 200px;
+}
+
+.elt_200 {
+    position: relative;
+    padding: 10px 8px;
+    left: 0;
+    top: 0;
+} .elt_200:hover {
+    background-color: #313133;
+    border-radius: 4px;
+    color: rgb(245, 222, 179);
+}
+
+
+
+
+main {
+    width: calc(100% - 255px);
+    height: calc(100% - 80px);
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+
+main section {
+    background: rgba(0, 0, 0, 0.021);
+    width: 100%;
+    min-height: 500px;
+    margin-bottom: 50px;
+    position: relative;
+}
+
+.grid_diplayed_elts {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 20px;
+    width: max-content;
+    margin: 0 auto;
+}
+
+
+.NoteRate {
+    background: rgb(44, 44, 44);
+    width: 240px;
+    height: 340px;
+    border: 1px solid transparent;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.164);
+    border-radius: 4px;
+    padding: 20px;
+    margin: 5px;
+    margin-top: 20px;
+    transition: 0.3s ease-in-out;
+} .NoteRate:hover {
+    transform: scale(1.05);
+}
+
+.NoteRate img:not(.no-affected) {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+}
+
+.no-affected {
+    margin: 5px;
+}
+
+.NoteRate ul {
+    max-width: 50%;
+}
+
+.NoteRate .valid {
+    color: yellow;
+}
+
+.NoteRate .invalid {
+    color: rgb(114, 114, 114);
+}
+
+.NoteRate p {
+    background: rgba(0, 0, 0, 0.082);
+    width: 100%;
+    height: 140px;
+    overflow: auto;
+    padding: 2px;
+    border-radius: 8px;
+    text-overflow: ellipsis; 
+}
+
+.NoteRate code {
+    background: rgba(255, 255, 255, 0.123);
+    padding: 3px 6px;
+    border-radius: 4px;
+    position:relative;
+    bottom: 10px;
+    left: 185px;
+}
+
+#errorcodes div, #downloadlinks div {
+    padding: 20px;
+    margin: 15px;
+    border-left: 2px solid rgba(255, 255, 255, 0.26);
+}
+
+#downloadlinks img {
+    width: auto;
+}
+
+#searchbarElements {
+    min-width: 250px;
+    background-color: #3f3f41;
+    border-radius: 5px;
+    padding: 8px 4px;
+    margin: 5px;
+} .searchselect select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border-radius: 0;
+    min-width: 250px;
+    border-radius: 5px;
+    color: #c9c9c9;
+    background-color: #3f3f41;
+    overflow-y: auto;
+}
+
+.OFFelement {
+    display: none;
+}
+
+.bder {
+    background: rgb(44, 44, 44);
+    width: 240px;
+    height: 340px;
+    border: 1px solid transparent;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.164);
+    border-radius: 4px;
+    padding: 20px;
+    margin: 5px;
+    margin-top: 20px;
+    transition: 0.3s ease-in-out;
+} .bder:hover {
+    transform: scale(1.05);
+}
+.bder::marker {
+    content: " ";
+}
+.bder .p-cheats {
+    padding: 0;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.212);
+    font-size: 12px;
+}
+.styleDOCS_folder {
+    color: rgb(255, 208, 0);
+}
+
+.styleDOCS_file {
+    color: white;
+}
+
+@media screen and (max-width:1872px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media screen and (max-width:1542px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media screen and (max-width:1230px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width:1000px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 0;
+    }
+    nav {
+        display: none;
+        box-shadow: 0 15px 20px black;
+    }
+    #ACls_responsive {
+        display: block;
+        z-index: 100 !important;
+    }
+    main {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:972px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(2, 1fr);
+        /* padding-left: 5%; */
+    }
+}
+
+@media screen and (max-width:644px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+@media screen and (max-width:450px) {
+    #downloadlinks img {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:326px) {
+    .NoteRate {
+        transform: scale(0.90);
+        margin-top: 0;
+    } .NoteRate:hover {
+        transform: scale(0.85);
+    }
+}

@@ -1,0 +1,326 @@
+<?php
+
+// Fonction pour rechercher un mot dans le contenu des balises spécifiées
+function search_in_files($search_term) {
+    // Les répertoires à parcourir
+    $directories = [
+        '../../PS3/content/',
+        '../../X360/content/',
+        '../../PS4/content/',
+        '../../32DSXL/content/'
+    ];
+
+    // Liste pour stocker les résultats
+    $results = [];
+
+    // Boucle à travers les répertoires
+    foreach ($directories as $directory) {
+        if (is_dir($directory)) {
+            if ($handle = opendir($directory)) {
+                while (($file = readdir($handle)) !== false) {
+                    if (in_array(pathinfo($file, PATHINFO_EXTENSION), ['html', 'php'])) {
+                        $file_content = file_get_contents($directory . $file);
+
+                        preg_match_all('/<h1 class="h1-cheats">(.*?)<\/h1>/', $file_content, $h1_matches);
+                        
+                        foreach ($h1_matches[1] as $match) {
+                            if (stripos($match, $search_term) !== false) {
+                                $results[] = [
+                                    'file' => $directory . $file,
+                                    'match' => $match
+                                ];
+                            }
+                        }
+                    }
+                }
+                closedir($handle);
+            }
+        }
+    }
+
+    return $results;
+}
+
+if (isset($_GET['search']) && !empty($_GET['search'])) {
+    $search_term = $_GET['search'];
+    $results = search_in_files($search_term);
+    echo json_encode($results);
+    exit;
+}
+?>
+
+<!DOCTYPE html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<title>Noa_chid's XMB PS3 - DRAGON BALL Z: BATTLE OF Z</title>
+<link rel="icon" type="image/png" sizes="16x16" href="../../db/images/nc.ico">
+<link rel="stylesheet" href="../../db/css/style.css">
+<link rel="stylesheet" href="../../db/css/content.css">
+<link rel="stylesheet" href="../../db/css/navbar.css">
+<link rel="stylesheet" href="../../db/css/searchbar.css">
+<link rel="stylesheet" href="../../db/css/footer.css">
+<link rel="stylesheet" href="../../db/css/toggle.css">
+<link rel="stylesheet" href="../../db/css/pages/index.css">
+<link rel="stylesheet" href="../../db/css/pages/UNDERindex.css">
+<link rel="stylesheet" href="../../db/css/pages/DLindex.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css" integrity="sha512-xh6O/CkQoPOWDdYTDqeRdPCVd1SpvCA9XXcUnZS2FmJNp1coAFzvtCN9BmamE+4aHK8yyUHUSCcJHgXloTyT2A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Suez+One&display=swap" rel="stylesheet">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="description" content="Mods & RTM - DRAGON BALL Z: BATTLE OF Z">
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lozad/dist/lozad.min.js"></script>
+<link rel="icon" href="../../favicon.ico" type="image/x-icon">
+<link rel="shortcut icon" href="../../favicon.ico" type="image/x-icon">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://noachidxmb.xyz">
+<meta property="og:image" content="https://noachidxmb.xyz/db/images/nc.ico">
+<meta name="theme-color" content="#8e0bff">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8054103152453534" crossorigin="anonymous"></script>
+<meta name="author" content="Noa_chid">
+<script async src="https://fundingchoicesmessages.google.com/i/pub-8054103152453534?ers=1" nonce="Un7pbDxBL0YKudShjl2LvQ"></script><script nonce="Un7pbDxBL0YKudShjl2LvQ">(function() {function signalGooglefcPresent() {if (!window.frames['googlefcPresent']) {if (document.body) {const iframe = document.createElement('iframe'); iframe.style = 'width: 0; height: 0; border: none; z-index: -1000; left: -1000px; top: -1000px;'; iframe.style.display = 'none'; iframe.name = 'googlefcPresent'; document.body.appendChild(iframe);} else {setTimeout(signalGooglefcPresent, 0);}}}signalGooglefcPresent();})();</script>
+<meta name="color-scheme" content="light">
+</head>
+<body>
+
+    <header>
+        <nav>
+          <div id="nav1">
+          <div id="suite_options" class="display_AllToggles">
+              <button class="close_btn_param">
+                <i class="fa-solid fa-right-from-bracket"></i>
+              </button>
+
+              <div id="toggle_div" class="FlexCenter2">
+                <div class="toggle_description">
+                  <h4>Dark Mod</h4>
+                </div>
+                <div id="background_toggle">
+                  <div id="on_toggle">
+                    <i class="fa-solid fa-moon"></i>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+            <script>
+              let followMouse = true;
+              let mouseX = 0, mouseY = 0;
+              let divX = 0, divY = 0;
+              let div = $("#suite_options");
+              const smoothFactor = 0.1;
+              $(document).on("mousemove", function(event) {
+                  mouseX = event.pageX;
+                  mouseY = event.pageY;
+              });
+              function updatePosition() {
+                  if (followMouse) {
+                      let divWidth = div.outerWidth();
+                      let divHeight = div.outerHeight();
+                      divX += (mouseX - divX - divWidth / 2) * smoothFactor;
+                      divY += (mouseY - divY - divHeight / 2) * smoothFactor;
+                      div.css("transform", `translate(${divX}px, ${divY}px)`);
+                  }
+                  requestAnimationFrame(updatePosition);
+              }
+              updatePosition();
+              div.on("mouseenter", function() {
+                  followMouse = false;
+              });
+              div.on("mouseleave", function() {
+                  followMouse = true;
+              });
+          </script>
+            
+            <button class="nc_param_i"><i class="cls_icon_param fa-solid fa-sliders"></i></button>
+            <img class="lozad nc_icon" src="../../db/images/logo/t.png" alt="">
+          </div>
+          <div id="nav2">
+            <div class="FlexCenter2">
+              <div class="nav2_div1">
+                <a class="a_Title" href="https://noachidxmb.xyz/" target="_self" id="ReplaceTextResponsive">Noa_chid's XMB</a>
+                <a class="a_Title0" href="https://noachidxmb.xyz/" target="_self" id="ReplaceTextResponsive0"><i class="fa-solid fa-house"></i></a>
+              </div>
+              <div class="nav2_div2">
+
+                <form id="searchForm" class="FlexCenter">
+                  <input type="text" id="searchInput" class="searchbar" name="search" placeholder="Search..." style="user-select: none;" required>
+                  <button class="btn_search" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </form>
+
+              </div>
+              <div class="nav2_div3">
+                <button onClick="ouvrirModal()" class="btn_navbarResponsive"><i class="fa-solid fa-bars"></i></button>
+              </div>
+            </div>
+          </div>
+          <div id="nav3">
+            <div class="cls_nav3Responsive FlexCenter2">
+              <span class="close">
+                <i class="fa-solid fa-xmark"></i>
+              </span>
+
+
+              
+              <div class="dropdown-container">
+                <button>JAILBREAKS</button>
+                <div class="dropdown">
+                <hr class="HRdropdown_resp">
+
+                  <div class="navbarSUIT_div">
+                    <div class="navbarSUIT_options">
+                      <div>
+                        <a class="title_a_navbar" href="../../PS3/content/jailbreaks.php" target="_self">PlayStation®3 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">OFW 4.92</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">HEN 4.92</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">D-REX 4.84</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">REX 4.84</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">D-PEX 4.92</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">PEX 4.92</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">HEN RUS 4.92.2</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">ITA 4.50</a></li>
+                          <li><a href="../../PS3/content/jailbreaks.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="#" target="_self">PlayStation®4 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="#" target="_self">n/a</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../32DSXL/content/jailbreaks.php" target="_self">3DS 2DS XL <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../32DSXL/content/jailbreaks.php" target="_self">MSET9</a></li>
+                          <li><a href="../../32DSXL/content/jailbreaks.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+              <div class="dropdown-container">
+                <button>MODS & RTM</button>
+                <div class="dropdown">
+                <hr class="HRdropdown_resp">
+
+                  <div class="navbarSUIT_div">
+                    <div class="navbarSUIT_options">
+                      <div>
+                        <a class="title_a_navbar" href="../../PS3/index.php" target="_self">PlayStation®3 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../PS3/content/gtav.php" target="_self">Grand Theft Auto V</a></li>
+                          <li><a href="../../PS3/content/minecraft.php" target="_self">MINECRAFT</a></li>
+                          <li><a href="../../PS3/content/blackops2.php" target="_self">CALL OF DUTY BLACK OPS 2</a></li>
+                          <li><a href="../../PS3/content/modernwarfare3.php" target="_self">CALL OF DUTY Modern Warfare 3</a></li>
+                          <li><a href="../../PS3/content/skyrim.php" target="_self">Skyrim</a></li>
+                          <li><a href="../../PS3/content/residentevil4hd.php" target="_self">Resident Evil 4 HD</a></li>
+                          <li><a href="../../PS3/index.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../PS4/index.php" target="_self">PlayStation®4 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../PS4/content/advancedwarfare.php" target="_self">CALL OF DUTY Advanced Warfare</a></li>
+                          <li><a href="../../PS4/content/modernwarfare2remastered.php" target="_self">CALL OF DUTY MW2R</a></li>
+                          <li><a href="../../PS4/content/blackops6.php" target="_self">CALL OF DUTY BLACK OPS 6</a></li>
+                          <li><a href="../../PS4/index.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../X360/index.php" target="_self">Xbox360 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../X360/content/gtav.php" target="_self">Grand Theft Auto V</a></li>
+                          <li><a href="../../X360/content/minecraft.php" target="_self">MINECRAFT</a></li>
+                          <li><a href="../../X360/content/blackops.php" target="_self">CALL OF DUTY BLACK OPS</a></li>
+                          <li><a href="../../X360/content/blackops2.php" target="_self">CALL OF DUTY BLACK OPS 2</a></li>
+                          <li><a href="../../X360/content/modernwarfare3.php" target="_self">CALL OF DUTY Modern Warfare 3</a></li>
+                          <li><a href="../../X360/index.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../32DSXL/index.php" target="_self">3DS 2DS XL <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../32DSXL/content/mariokart7.php" target="_self">MARIOKART 7</a></li>
+                          <li><a href="../../32DSXL/index.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+              <div class="dropdown-container">
+                <button>TOOLS & FILES</button>
+                <div class="dropdown">
+                <hr class="HRdropdown_resp">
+
+                  <div class="navbarSUIT_div">
+                    <div class="navbarSUIT_options">
+                      <div>
+                        <a class="title_a_navbar" href="../../PS3/content/xmb.php" target="_self">PlayStation®3 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">Multiman</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">Webman</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">CCAPI 2.80 Rev5</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">Idpset v0.93</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">PSN Patch</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">SEN Enabler v6.2.6</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">All Moving Icons</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">Self UPDATER PS3</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">Roulette VSH Menu</a></li>
+                          <li><a href="../../PS3/content/xmb.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../PS4/content/xmb.php" target="_self">PlayStation®4 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../PS4/content/xmb.php" target="_self">XPlorer 2.03</a></li>
+                          <li><a href="../../PS4/content/xmb.php" target="_self">PS4 Temperature</a></li>
+                          <li><a href="../../PS4/content/xmb.php" target="_self">CEX2SEMI-DEX</a></li>
+                          <li><a href="../../PS4/content/xmb.php" target="_self">SMB Client 1.10</a></li>
+                          <li><a href="../../PS4/content/xmb.php" target="_self">FTP Client 1.0.8</a></li>
+                          <li><a href="../../PS4/content/xmb.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../X360/content/dashboard.php" target="_self">Xbox360 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../X360/content/dashboard.php" target="_self">QUICKTOOL</a></li>
+                          <li><a href="../../X360/content/dashboard.php" target="_self">SUPERIORITY</a></li>
+                          <li><a href="../../X360/content/dashboard.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                      <div>
+                        <a class="title_a_navbar" href="../../32DSXL/content/menu.php" target="_self">3DS 2DS XL <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../32DSXL/content/menu.php" target="_self">FBI</a></li>
+                          <li><a href="../../32DSXL/content/menu.php" target="_self">Universal Updater</a></li>
+                          <li><a href="../../32DSXL/content/menu.php" target="_self">More...</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+              <div class="dropdown-container">
+                <button>STORES</button>
+                <div class="dropdown">
+                <hr class="HRdropdown_resp">
+
+                  <div class="navbarSUIT_div">
+                    <div class="navbarSUIT_options">
+                      <div>
+                        <a class="title_a_navbar" href="../../PS3/content/stores.php" target="_self">PlayStation®3 <span><i class="fa-solid fa-chevron-right"></i></span></a>
+                        <ul>
+                          <li><a href="../../PS3/content/stores.php" target="_self">ZeyFox Store</a></li>
+                          <li><a href="../../PS3/content/stores.php" target="_self">Zuko Store</a></li>
+                          <li><a href="../../PS3/content/stores.php" target="_self">Yukios Store</a></li>
+                          <li><a href="../../PS3/content/stores.php" target="_self">PK
