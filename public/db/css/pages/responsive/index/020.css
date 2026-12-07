@@ -1,0 +1,49 @@
+@media screen and (max-width:606px) {
+    .POST_div:not(.notaffectedbyFORresponsive) {
+        width: 90%;
+    }
+    .notaffectedbyFORresponsive {
+        width: 100%;
+        border-radius: 0;
+    }
+    .video_pub_element {
+        border-radius: 0;
+    }
+    .div_content1 {
+        width: 100%;
+        border-radius: 0;
+    }
+    .div_content2 {
+        width: 90%;
+    }
+
+    .div_content_money {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(to bottom left, #01296e 60%, #0099dc 40%);
+    }
+    .menu-container_als {
+        top: 120px;
+        left: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .div_content_money button {
+        font-size: 24px;
+    }
+    .div_content_money img {
+        margin-bottom: 140px;
+        margin-top: 20px;
+    }
+    .menu_als_button {
+        position: relative;
+        margin-top: 80px;
+    } .menu_als_button p {
+        margin: 0;
+        padding: 0;
+    }
+}

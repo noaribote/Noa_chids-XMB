@@ -1,0 +1,5 @@
+@media screen and (max-width:632px) {
+    .OFFelement {
+        transform: scale(0.85);
+    }
+}

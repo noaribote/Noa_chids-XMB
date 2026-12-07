@@ -1,0 +1,15 @@
+mark {
+    background: none;
+}
+
+.price1 {
+    color: rgb(255, 255, 255);
+    position: relative;
+    z-index: 2;
+}
+
+
+.price21 {
+    text-decoration: line-through;
+    color: red;
+}

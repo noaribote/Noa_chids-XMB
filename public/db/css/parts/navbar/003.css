@@ -1,0 +1,182 @@
+
+
+.HRdropdown_resp {
+    width: 100px;
+    display: none;
+}
+
+@keyframes bottomTOtop_animation {
+    0% {transform: translateY(600px);}
+    100% {transform: translateY(0);}
+}
+@keyframes bottomTOtop_animation_inverse {
+    0% {transform: translateY(0);}
+    100% {transform: translateY(600px);}
+}
+.dropdownSecondeVISIBLE {
+    animation: bottomTOtop_animation 0.5s forwards;
+}
+.dropdownSecondeHIDDEN {
+    animation: bottomTOtop_animation_inverse 0.3s forwards;
+}
+
+
+
+
+
+
+
+
+.navbarSUIT_div {
+    /* background: red; */
+    border-radius: 5px;
+    top: 0;
+    left: 0;
+    position: relative;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+}
+
+.navbarSUIT_options {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  
+}
+
+.navbarSUIT_options div {
+    /* background: blue; */
+    margin: 10px;
+    width: auto;
+    padding: 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes RIGHTchevron_appear {
+    0% {opacity: 0; transform: translate(-30px);}
+    100% {opacity: 1; transform: translate(0);}
+}
+.navbarSUIT_options div h1 {
+    color: var(--colorH1_HyperLinks);
+    font-size: 15px;
+}
+.navbarSUIT_options div .title_a_navbar {
+    color: var(--colorH1_HyperLinks);
+    font-size: 15px;
+    text-decoration: none;
+    font-weight: 700;
+    top: 10px;
+    position: relative;
+    margin: 0;
+    padding: 10px;
+    padding-left: 0;
+} .navbarSUIT_options div .title_a_navbar:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+
+
+.navbarSUIT_options div span {
+    opacity: 0;
+    color: var(--colorH1_HyperLinks);
+    font-size: 13px;
+    position: absolute;
+    top: 10px;
+}
+.title_a_navbar:hover span {
+    animation: RIGHTchevron_appear 0.4s forwards;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.navbarSUIT_options div ul {
+    margin-left: -40px;
+}
+
+.navbarSUIT_options div ul li::marker {
+    content: "";
+}
+
+.navbarSUIT_options div ul li {
+    margin-top: 4px;
+    display: flex;
+    position: relative;
+}
+
+.navbarSUIT_options div ul li address {
+    color: var(--colorHYPERLINKS);
+    text-decoration: none;
+    font-size: 13px;
+    cursor: default;
+    user-select: all;
+}
+
+.navbarSUIT_options div ul li a {
+    color: var(--colorHYPERLINKS);
+    text-decoration: none;
+    font-size: 13px;
+}
+.navbarSUIT_options div ul li a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+@keyframes opacimodal {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 100%;
+    }
+}
+@keyframes animationnavbar {
+    0% {
+        transform: translate(100px);
+    }
+    100% {
+        transform: translate(0px);
+    }
+}
+

@@ -1,0 +1,239 @@
+
+
+
+
+
+
+/* SITEMAP */
+/* .div_sitemap1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 225px;
+    height: 100%;
+    background-color: var(--background-D);
+    border-right: 2px solid var(--border-G);
+    z-index: 99;
+} .div_sitemap1 a {
+    color: white;
+    font-size: 15px;
+    font-weight: 900;
+    text-decoration: none;
+} .div_sitemap1 ul li a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    background-color: rgba(128, 128, 128, 0.205);
+    padding: 5px;
+    margin: 5px;
+    transition: 0.2s;
+} .div_sitemap1 ul li a:hover {
+    transition: 0.2s;
+    transform: scale(0.95);
+} .div_sitemap1 ul li::marker {
+    content: normal;
+    color: white;
+} .hr-vertic_elementSide {
+    border:none;
+    border-left:1px solid hsla(200, 10%, 50%,100);
+    height:10px;
+    width:1px;
+    margin: 10px;
+} */
+
+
+
+
+
+
+footer {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    bottom: -520px;
+    background: var(--background-D);
+    border-top: 2px solid var(--border-G);
+    user-select: none;
+}
+
+.posit-discord-ifrm {
+    position: absolute;
+    bottom: 0;
+    right: 5px;
+}
+
+.hr-vertic {
+    border:none;
+    border-left:1px solid hsla(200, 10%, 50%,100);
+    height:10px;
+    width:1px;
+    margin: 10px;
+}
+
+.a-link-footerNO {
+    color: rgba(255, 255, 255, 0.773);
+    font-size: 13px;
+    text-decoration: none;
+    cursor: default;
+}
+
+.a-link-footer {
+    color: rgba(255, 255, 255, 0.773);
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+.a-link-footer:hover {
+    color: white;
+    text-decoration:underline;
+}
+
+.iconfooterHTML {
+    color: orangered;
+    text-shadow: none;
+    margin: 5px;
+    font-size: 30px;
+}
+.iconfooterSECURITY {
+    color: #f48120;
+    text-shadow: none;
+    margin: 5px;
+    margin-top: 0;
+    top: 15px;
+    position: relative;
+    opacity: 60%;
+    font-size: 20px;
+}
+.iconfooterPHP {
+    color: #787cb4;
+    text-shadow: none;
+    margin: 5px;
+    margin-top: 0;
+    top: 15px;
+    position: relative;
+    opacity: 60%;
+    font-size: 20px;
+}
+.iconfooterNODEJS {
+    color: #80bd00;
+    text-shadow: none;
+    margin: 5px;
+    margin-top: 0;
+    top: 15px;
+    position: relative;
+    opacity: 60%;
+    font-size: 20px;
+}
+.iconfooterCSS {
+    color: rgb(19, 147, 226);
+    text-shadow: none;
+    margin: 5px;
+    font-size: 30px;
+}
+.iconfooterJS {
+    color: yellow;
+    text-shadow: none;
+    margin: 5px;
+    font-size: 30px;
+}
+
+.adrs-footer {
+    color: rgba(255, 255, 255, 0.773);
+    font-size: 13px;
+    text-decoration: none;
+    cursor: text;
+    user-select: all;
+}
+
+.adrs-footer:hover {
+    color: white;
+}
+
+.BTN-footer {
+    color: rgba(255, 255, 255, 0.773);
+    font-size: 21px;
+    text-decoration: none;
+    opacity: 100%;
+}
+
+.BTN-footer:hover {
+    opacity: 60%;
+}
+
+.img-cls-footer {
+    height: auto;
+    border-radius: 50%;
+    width: 80px;
+    position: relative;
+    top: -85px;
+    padding: 5px;
+    background-color: rgba(128, 128, 128, 0.178);
+    border-top: 2px solid transparent;
+    border-right: 2px solid transparent;
+    border-bottom: 2px solid transparent;
+    border-left: 2px solid transparent;
+    animation: colorChangeBorders2 5.5s linear infinite;
+}
+@keyframes colorChangeBorders2 {
+    0% {
+        border-top-color:transparent;
+        border-right-color:transparent;
+        border-left-color:transparent;
+        border-bottom-color: var(--background-B);
+    }
+    25% {
+        border-top-color:transparent;
+        border-right-color:transparent;
+        border-left-color:white;
+        border-bottom-color: transparent;
+    }
+    50% {
+        border-top-color:white;
+        border-right-color:transparent;
+        border-left-color: transparent;
+        border-bottom-color: transparent;
+    }
+    75% {
+        border-top-color:transparent;
+        border-left-color:transparent;
+        border-right-color: var(--background-B);
+        border-bottom-color: transparent;
+    }
+    100% {
+        border-top-color:transparent;
+        border-right-color:transparent;
+        border-left-color:transparent;
+        border-bottom-color: var(--background-B);
+    }
+}
+
+.p-footer {
+    text-shadow: none;
+    color: rgba(255, 255, 255, 0.773);
+    font-size: 12px;
+    width: 1000px;
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    user-select: text;
+}
+
+.posit-footer-medias {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}
+
+.posit-princip-footer {
+    position: relative;
+    top: 160px;
+}
+
+.Responsiveiframefooter {
+    z-index: -1;
+    height: 390px;
+}
+

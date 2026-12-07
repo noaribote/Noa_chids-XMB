@@ -1,0 +1,12 @@
+@media screen and (max-width:920px) {
+    .div_modmenuLOGO {
+        flex-direction: column;
+        bottom: auto;
+        right: auto;
+        position: relative;
+        width: 100%;
+    }
+    #diplsayNONE-Special {
+        display: none;
+    }
+}

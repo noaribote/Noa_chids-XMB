@@ -1,0 +1,118 @@
+.section_cls_modsrtm {
+    border-radius: 15px;
+    position: relative;
+    top: var(--hauteur180RES);
+    width: auto;
+    background: var(--colorPASblanc2);
+    height: auto;
+    padding: 0;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.FlexCenterGRID {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.img-a-game-logo {
+    pointer-events: visible;
+    position: relative;
+    height: 225px;
+    width: 200px; /* pour responsive : (275x0,5)x2,5 */
+    border: 3px solid transparent;
+    box-shadow: 5px 5px 0px black;
+    border-radius: 5px;
+    transition: transform 0.5s ease-out;
+    will-change: transform;
+}
+.img-a-game-logo:hover {
+    transition: 0.1s;
+    opacity: 100%;
+    box-shadow: 0px 0px 0px black;
+    border: 3px solid white;
+    border-radius: 1px;
+}
+.img-a-game-logoX {
+    pointer-events:visible;
+    position: relative;
+    height: 255px;
+    width: 200px; /* pour responsive : (275x0,5)x2,5 */
+    border: 3px solid transparent;
+    box-shadow: 5px 5px 0px black;
+    border-radius: 5px;
+    transition: transform 0.5s ease-out;
+    will-change: transform;
+}
+.img-a-game-logoX:hover {
+    transition: 0.1s;
+    opacity: 100%;
+    box-shadow: 0px 0px 0px black;
+    border: 3px solid white;
+    border-radius: 1px;
+}
+.img-a-game-logoDS {
+    pointer-events:visible;
+    position: relative;
+    height: 180.6px;
+    width: 200px;
+    border: 3px solid transparent;
+    box-shadow: 5px 5px 0px black;
+    border-radius: 5px;
+    transition: transform 0.5s ease-out;
+    will-change: transform;
+}
+.img-a-game-logoDS:hover {
+    transition: 0.1s;
+    opacity: 100%;
+    box-shadow: 0px 0px 0px black;
+    border: 3px solid white;
+    border-radius: 1px;
+}
+
+.cache {
+    display: block;
+}
+
+.cache a {
+    height: 225px;
+    width: 200px;
+}
+
+.searchselect {
+    position: relative;
+    top: 15px;
+    padding-bottom: 50px;
+}
+
+.searchselect select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border-radius: 0;
+    width: 500px;
+    padding: 10px;
+    border: 1px solid var(--blackBLACK);
+    border-radius: 5px;
+    color: var(--blackBLACK);
+    background-color: var(--whiteBLANC);
+    transition: border-color 0.3s, box-shadow 0.3s;
+    overflow-y: auto;
+}
+
+.searchselect select:hover {
+    border-color: var(--blackBLACK);
+    box-shadow: 0 0 0 1px var(--blackBLACK);
+    cursor: pointer;
+}
+
+.searchselect select:focus {
+    outline: none;
+    border-color: var(--blackBLACK);
+    box-shadow: 0 0 0 1px var(--blackBLACK);
+}
+
+.searchselect select option {
+    padding: 10px;
+}
+

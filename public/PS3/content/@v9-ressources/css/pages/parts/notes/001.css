@@ -1,0 +1,72 @@
+.content {
+    padding-top: 80px;
+  }
+
+  li::marker {
+    content: "";
+}
+
+.li-cls-cms {
+    position: relative;
+    width: 100%;
+    margin: 25px;
+    text-decoration: none;
+}
+
+.div-comms {
+    width: 500px;
+    height: 200px;
+    /* border-radius: 10px; */
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    background: var(--background-D);
+    color: white;
+    padding: 5px;
+}
+.markforcoms {
+    background: none;
+    text-decoration: none;
+    border: none;
+}
+.img-- {
+    pointer-events: none;
+    user-select: none;
+    height:75px;
+    width: 75px;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.h1-cms {
+    position: relative;
+    top: -80px;
+    font-size: 20px;
+}
+.div-cms {
+    position: relative;
+    top: -10px;
+}
+
+.color-star-1 {
+    color: rgba(255, 255, 255, 0.551);
+}
+.color-star-2 {
+    color: rgb(254, 243, 49);
+}
+
+
+
+
+.a-add-finalbut {
+    cursor: pointer;
+    z-index: 20;
+    pointer-events: all;
+    padding: 7px;
+    margin-bottom: 50px;
+    width: 10px;
+    height: 10px;
+    text-decoration: none;
+    color: black;
+    text-shadow: none;
+    border-radius: 5px;
+    background-color: rgba(183, 183, 183, 0.933);
+}

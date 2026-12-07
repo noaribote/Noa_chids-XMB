@@ -1,0 +1,8 @@
+@media screen and (max-width:780px) {
+    .divgab2 {
+        position: fixed;
+    }
+    .divgab3 {
+        position: fixed;
+    }
+}

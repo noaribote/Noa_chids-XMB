@@ -1,0 +1,6 @@
+@media screen and (max-width:700px) {
+    .scrolltotop_cls {
+        bottom: 25px;
+        right: 25px;
+    }
+}

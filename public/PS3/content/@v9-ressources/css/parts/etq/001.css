@@ -1,0 +1,55 @@
+.searchselect {
+    position: absolute;
+    top: 251px;
+    opacity: 0;
+    animation: filterbar 2s ease-in-out 0.2s forwards;
+}
+
+.searchselect select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border-radius: 0;
+    width: 100px;
+    padding: 10px;
+    border: none;
+    border-left: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    background-color: var(--background-D);
+    cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    overflow-y: auto;
+  }
+  
+  .searchselect select:hover {
+    border-color: white;
+  }
+  
+  .searchselect select:focus {
+    outline: none;
+    border-color: white;
+  }
+  
+  .searchselect select option {
+    padding: 10px;
+  }
+  
+
+  @keyframes filterbar {
+    0% {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    33% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+
+  

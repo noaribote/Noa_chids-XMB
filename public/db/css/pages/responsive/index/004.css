@@ -1,0 +1,40 @@
+@media screen and (max-width:1190px) {
+
+    #space_responsive_1 { display: none; }
+    #space_responsive_2 { display: block; }
+
+    .div_content2 {
+        height: 180px;
+        background: linear-gradient(to bottom right, #193b66, #2323b6);
+    }
+    .needhelp-resp {
+        display: block;
+        width: auto;
+        height: 90%;
+        position: absolute;
+        right: 10px;
+        bottom: 1px;
+        z-index: -1 !important;
+        user-select: none;
+        pointer-events: none;
+    }
+    .discordLINK {
+        right: auto;
+        left: 10px;
+        top: auto;
+        bottom: 10px;
+        transform: scale(0.7);
+        transition: 0.2s;
+    } .discordLINK:hover {
+        transform: scale(0.75);
+        transition: 0.2s;
+    }
+    .discordTEXT {
+        padding-right: 180px;
+        left: 15px;
+        font-size: 12px;
+    }
+    .discordTEXT p {
+        margin: 5px;
+    }
+}

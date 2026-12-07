@@ -1,0 +1,209 @@
+.h1title {
+    color: #f0f0f0;
+    font-size: 80px;
+    position: relative;
+    top: 160px;
+    user-select: none;
+    font-family: 'Suez One', serif;
+    /* background: linear-gradient(to bottom left,var(--background-B) 20% 30%,rgb(29, 29, 29) 20% 80%,#b595ff 20% 30%); */
+}
+
+/* .FlexCenter:has(.h1title)  {
+    width: 100%;
+    margin-top: 90px;
+    height: 250px;
+    background-color:rgb(29, 29, 29);
+} */
+
+.h2title {
+    color: #f0f0f0;
+    font-size: 20px;
+    position: relative;
+    top: 170px;
+    user-select: none;
+    font-family: 'Suez One', serif;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@keyframes buttons_app {
+    0% {opacity: 0; transform: translateY(-100px) scale(0.8);}
+    100% {opacity: 1;transform: translateY(0) scale(0.7);}
+}
+
+@keyframes buttons_ModsRtm {
+    0% {opacity: 0; transform: translateY(100px) scale(0.8);}
+    100% {opacity: 1;transform: translateY(0) scale(0.7);}
+}
+
+
+.FlexCenterCONTENT--1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.divOFallDivsINFORMATIONS {
+    position: relative;
+    top: 280px;
+}
+
+.divContent---001 {
+    width: 550px;
+    height: 250px;
+    position: relative;
+    z-index: 30;
+    margin: 10px 0 10px 0;
+    transform: scale(0.7);
+    background:var(--background-D);
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    border-radius: 0;
+    overflow: hidden;
+    text-decoration: none;
+    cursor: pointer;
+    opacity: 0;
+    animation: buttons_app 0.6s forwards;
+    transition: 0.8s;
+} .divContent---001:hover {
+    transition: 0.2s;
+    box-shadow: 0 0 10px white;
+}
+.divContent---002 {
+    width: 1350px;
+    height: 250px;
+    position: relative;
+    margin: 10px 0 10px 0;
+    transform: scale(0.7);
+    background:var(--background-D);
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    border-radius: 0;
+    overflow: hidden;
+    text-decoration: none;
+    cursor: pointer;
+    opacity: 0;
+    animation: buttons_ModsRtm 0.6s forwards;
+    transition: 0.8s;
+} .divContent---002:hover {
+    transition: 0.2s;
+    box-shadow: 0 0 10px white;
+}
+
+.imgbackground {
+    z-index: -1 !important;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    /* opacity: 40%; */
+    filter:brightness(40%);
+    position: fixed;
+}
+
+.divAFTERfirstDIV {
+    margin: 200px;
+    width: 90%;
+    border-left: 2px solid white;
+    border-right: 2px solid white;
+}
+
+.iconBACKGROUND {
+    z-index: 21;
+    position: absolute;
+} .iconBACKGROUND i {
+    font-size: 120px;
+    color: rgba(255, 255, 255, 0.116);
+    margin: 0;
+    padding: 0;
+    text-shadow: none;
+    user-select: none;
+}
+
+.divINdivICONbackground {
+    z-index: 22;
+    position: relative;
+} .divINdivICONbackground h1, .divINdivICONbackground h2 {
+    color: white;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.FlexCenterRes2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.CenterOf3features {
+    transform: scale(0.7);
+    position: relative;
+    top: 250px;
+}
+
+.btn-div-acc {
+    background: none;
+    border: none;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    margin: 15px 10px 15px 10px;
+}
+.btn-div-acc:hover {
+    transform: none;
+}
+
+.bhov1 {
+    transition: 0.2s;
+    transform: scale(1.1);
+}
+
+.btn-div-div-acc {
+    height: 250px;
+    width: 250px;
+    background:var(--background-D);
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    overflow: hidden;
+}
+
+.img-div-acc {
+    background:var(--background-D);
+    height: auto;
+    width: 100%;
+    position: relative;
+    object-fit: cover;
+    transform: scale(1.2);
+}
+
+.divCORE2 {
+    margin-bottom: -200px;
+}
+
+.btn-div-div-GTAacc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    width: 150px;
+    background:var(--background-D);
+    position: relative;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    overflow: hidden;
+}
+
+.img-div-GTAacc {
+    width: 95%;
+}
+

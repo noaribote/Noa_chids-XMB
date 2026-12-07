@@ -1,0 +1,13 @@
+@media screen and (max-width:1142px) {
+    .div_modmenu .img_modmenu1 {
+        display: none;
+    }
+    .div_modmenu .img_modmenu3 {
+        position: absolute;
+        bottom: 60px;
+        right: 50px;
+    }
+    .div_modmenu .img_modmenu2 {
+        display: none;
+    }
+}

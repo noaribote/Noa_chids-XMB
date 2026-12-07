@@ -1,0 +1,66 @@
+
+
+.img-a-game-logo {
+    pointer-events:visible;
+    position: relative;
+    height: 225px;
+    width: 200px; /* pour responsive : (275x0,5)x2,5 */
+    border: 3px solid transparent;
+    /* -webkit-filter: grayscale(100%);
+    filter: grayscale(100%); */
+    /* opacity: 80%; */
+    box-shadow: 5px 5px 0px black;
+    border-radius: 5px;
+    transition: opacity 0.3s ease, border 0.2s ease-in-out;
+    transition: 0.2s;
+}
+.img-a-game-logo:hover {
+    transition: 0.2s;
+    opacity: 100%;
+    /* -webkit-filter: grayscale(0%);
+    filter: grayscale(0%); */
+    box-shadow: 0px 0px 0px black;
+    border: 3px solid white;
+    border-radius: 1px;
+    animation: zoom-in 0.3s forwards;
+}
+.img-a-game-logoX {
+    pointer-events:visible;
+    position: relative;
+    height: 255px;
+    width: 200px; /* pour responsive : (275x0,5)x2,5 */
+    border: 3px solid transparent;
+    /* -webkit-filter: grayscale(100%);
+    filter: grayscale(100%); */
+    /* opacity: 80%; */
+    box-shadow: 5px 5px 0px black;
+    border-radius: 5px;
+    transition: opacity 0.3s ease, border 0.2s ease-in-out;
+    transition: 0.2s;
+}
+.img-a-game-logoX:hover {
+    transition: 0.2s;
+    opacity: 100%;
+    /* -webkit-filter: grayscale(0%);
+    filter: grayscale(0%); */
+    box-shadow: 0px 0px 0px black;
+    border: 3px solid white;
+    border-radius: 1px;
+    animation: zoom-in 0.3s forwards;
+}
+
+@keyframes zoom-in {
+    0% {
+        /* transform: scale(1); */
+        transform: perspective(800px) rotateY(0deg) rotateX(0deg) scale(1);
+    }
+    50% {
+        /* transform: scale(1.15); */
+        transform: perspective(800px) rotateY(15deg) rotateX(10deg) scale(1.25);
+    }
+    100% {
+        /* transform: scale(1); */
+        transform: perspective(800px) rotateY(15deg) rotateX(10deg) scale(1.1);
+    }
+}
+

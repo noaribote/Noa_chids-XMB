@@ -1,0 +1,5 @@
+@media screen and (max-width:468px) {
+    .h1-password br {
+        display: block;
+    }
+}

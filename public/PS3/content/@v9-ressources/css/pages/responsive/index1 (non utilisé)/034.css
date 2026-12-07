@@ -1,0 +1,11 @@
+@media screen and (max-width:505px) {
+    .div1 {
+        transform: scale(0.6);
+    }
+    .divgab2 {
+        right: -85px;
+    }
+    .divgab3 {
+        left: -85px;
+    }
+}

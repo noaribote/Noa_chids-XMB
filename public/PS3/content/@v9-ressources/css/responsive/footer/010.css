@@ -1,0 +1,8 @@
+@media screen and (max-width:903px) {
+    .p-footer {
+        width: 500px;
+    }
+    .p-footer br {
+        display: none;
+    }
+}

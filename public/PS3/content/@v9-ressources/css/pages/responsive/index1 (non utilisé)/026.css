@@ -1,0 +1,8 @@
+@media screen and (max-width:762px) {
+    .divgab2 {
+        right: -20px;
+    }
+    .divgab3 {
+        left: -20px;
+    }
+}

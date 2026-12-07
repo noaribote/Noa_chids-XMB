@@ -1,0 +1,8 @@
+@media screen and (max-width:885px) {
+    .FlexCenterGRIDArticles {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .video-div-cheats {
+        height: 185px;
+    }
+}

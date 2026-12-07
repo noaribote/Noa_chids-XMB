@@ -1,0 +1,9 @@
+@media screen and (max-width:342px) {
+    h1 {
+        transform: scale(1);
+        font-size: 13px;
+    }
+    .GRANDTITRECGU {
+        font-size: 17px;
+    }
+}

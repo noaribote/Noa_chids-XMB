@@ -1,0 +1,10 @@
+@media screen and (max-width:1584px) {
+    .navbarSUIT_options {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);  
+    }
+    .dropdown {
+        width: 300px;
+        height: auto;
+    }
+}

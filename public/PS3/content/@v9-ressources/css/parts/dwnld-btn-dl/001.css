@@ -1,0 +1,119 @@
+.DIV-DOWNLOAD-SCREEN-PS3 {
+    z-index: 999 !important;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.452);
+    display: none;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation: keyanimationdwls 0.2s forwards;
+}
+
+@keyframes keyanimationdwls {
+    0%{opacity: 0;}
+    100%{opacity: 1;}
+}
+
+:root {
+    --fini: #91d210;
+    --encours: #91d210;
+  }
+   
+  .containerDWLD {
+    max-width: 50%;
+    top: 325px;
+    position: relative;
+    transform: scale(0.6);
+    margin: 0px auto;
+    width: 100%;
+  }
+  
+  .progressbar-wrapper {
+    background-color: #4f4f4f;
+    border-radius: 15px;
+    border: 2px solid rgb(136, 136, 136);
+    color: white;
+    width: 100%;
+    height: 9px;
+  }
+  
+  .progressbar {
+    background-color: var(--encours);
+    color: white;
+    padding: 1px;
+    text-align: right;
+    font-size: 15px;
+  }
+  
+  .progressbar[id="lloading"] {
+     background-color: var(--encours);
+     border-radius: 15px;
+     border-top-right-radius: 5px;
+     border-bottom-right-radius: 5px;
+  }
+  
+  .progressbar[id="lloaded"] {
+     background-color: var(--fini);
+     color: black;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border-radius: none;
+  }
+    
+  .loading {
+    width: 0%;
+    height: 6px;
+    animation: chargeemnt 0.5s forwards;
+  }
+  
+  @keyframes chargeemnt {
+      0% {
+          width: 0.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      10% {
+          width: 9.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      20% {
+          width: 19.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      30% {
+          width: 29.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      40% {
+          width: 39.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      50% {
+          width: 49.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      60% {
+          width: 59.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      70% {
+          width: 69.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      80% {
+          width: 79.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      90% {
+          width: 89.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+      100% {
+          width: 99.8%; /*  100% = 99.8 | 50% = 49.8... */
+      }
+  }
+  
+  .PPPcls {
+      color: white;
+      font-size: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, Helvetica, sans-serif;
+  }
+
+  

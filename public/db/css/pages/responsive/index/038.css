@@ -1,0 +1,5 @@
+@media screen and (max-width:294px) {
+    .menu-container_als {
+        transform: scale(0.7);
+    }
+}

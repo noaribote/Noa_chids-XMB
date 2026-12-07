@@ -1,0 +1,32 @@
+@keyframes displayAnimateBACKGROUND {
+    0% {opacity: 0;}
+    100% {opacity: 60%;}
+} @keyframes displayAnimate {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+.instructionbackground {
+    background: rgba(0, 0, 0, 0.712);
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    z-index: 999 !important;
+    opacity: 0;
+    animation: displayAnimateBACKGROUND 0.2s forwards;
+    border-top-right-radius: -60px;
+ }
+
+
+/* .instruction0181 {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    z-index: 999 !important;
+    bottom: 0;
+    right: 0;
+    opacity: 0;
+    animation: displayAnimateBACKGROUND 0.2s forwards;
+} */

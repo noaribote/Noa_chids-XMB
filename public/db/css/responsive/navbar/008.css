@@ -1,0 +1,110 @@
+@media screen and (max-width:1190px) {
+    .HRdropdown_resp {
+        display: block;
+    }    
+    .btn_navbarResponsive {
+        display: block;
+    }
+    .nav2_div1 {
+        width: 20%;
+    }
+    .nav2_div2 {
+        width: 60%;
+    }
+    .nav2_div3 {
+        width: 20%;
+    }
+    header nav #nav1 {
+        display: none;
+    }
+    header nav #nav2 {
+        top: 0;
+        height: 50px;
+    }
+
+    header nav #nav3 {
+        display: none;
+        position: fixed;
+        z-index: 990 !important;
+        left: 0;
+        right: auto;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background-color: rgba(0, 0, 0, 0.397);
+        opacity: 0;
+        animation: 0.2s opacimodal forwards;
+        border: none;
+    }
+    header nav #nav3 .cls_nav3Responsive {
+        background: var(--whiteBLANC);
+        user-select: none;
+        border-top: none;
+        border-left: 2px solid var(--border-G);
+        border-radius: 0;
+        position: absolute;
+        right: 0;
+        top: 0;
+        padding: 5px;
+        outline:none;
+        width: 250px;
+        height: 100%;
+        animation-name: animationnavbar;
+        animation-duration: 0.6s;
+        overflow-y: scroll;
+        z-index: 991 !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    header nav #nav3 .cls_nav3Responsive::-webkit-scrollbar {
+        display: block;
+        width: 5px;
+    }
+    header nav #nav3 .cls_nav3Responsive::-webkit-scrollbar-track {
+        background-color: var(--background-D);
+    }
+    header nav #nav3 .cls_nav3Responsive::-webkit-scrollbar-thumb {
+        background-color: grey;
+        border-radius: 1px;
+    }
+    header nav #nav3 .cls_nav3Responsive::-webkit-scrollbar-thumb:hover {
+        background-color: rgb(177, 177, 177);
+    }
+    .close {
+        display: block;
+    }
+
+    .dropdown-container {
+        width: 100%;
+    }
+
+    .dropdown-container button {
+        border: 2px solid black;
+        padding-top: 6px;
+        padding-bottom: 6px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+        width: 100%;
+        position: relative;
+    }
+
+    .dropdown {
+        display: none;
+        position: fixed;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 95%;
+        background: var(--colorPASblanc);
+        border-radius: 20px 20px 0 0;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+        z-index: 999 !important;
+    }
+
+    #ReplaceTextResponsive {display: none;}
+    #ReplaceTextResponsive0 {display: block;}
+}

@@ -1,0 +1,13 @@
+@media screen and (max-width:1190px) {
+    .btn_search {
+        right: 4%;
+        top: 5px;
+    }
+    .searchbar {
+        top: 3px;
+    }
+    .popup {
+        top: 60px;
+        width: 52%;
+    }
+}

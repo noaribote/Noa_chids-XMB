@@ -1,0 +1,8 @@
+@media screen and (max-width: 465px) {
+    img {
+        /* width: calc(100% - 80px);
+        min-width: calc(100% - 80px); */
+        width: 100%;
+        min-width: 100%;
+    }
+}

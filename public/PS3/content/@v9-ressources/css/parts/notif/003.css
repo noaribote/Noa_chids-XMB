@@ -1,0 +1,111 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.div-pub2 {
+    width: 245px;
+    height: 55px;
+    background: rgb(255, 255, 255);
+    position: fixed;
+    z-index: 99 !important;
+    top: 120px;
+    left: 0;
+    transform: scale(1.2);
+    user-select: none;
+    pointer-events: none;
+    cursor: default;
+    animation: loadnoif22 0.5s;
+    opacity: 1;
+    display: none;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.31);
+}
+
+@keyframes loadnoif22 {
+    0% {
+        transform: translateX(-200px) scale(1.2);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0) scale(1.2);
+        opacity: 1;
+    }
+}
+
+@keyframes l2oadnoif22 {
+    0% {
+        transform: translateX(-200px) scale(0.9);
+        opacity: 0;
+    }
+    100% {
+        transform: translateX(0) scale(0.9);
+        opacity: 1;
+    }
+}
+
+
+.img-pub2 {
+    height: auto;
+    width: 35px;
+    position: relative;
+    top: 8px;
+    left: 5px;
+}
+
+.p-notif2 {
+    font-size: 13px;
+    color: rgb(0, 0, 0);
+    margin-left: 10px;
+    position: relative;
+    top: 8px;
+    left: 5px;
+    text-shadow: none;
+}
+

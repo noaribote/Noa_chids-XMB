@@ -1,0 +1,5 @@
+@media screen and (max-width:1190px) {
+    :root {
+        --hauteur180RES: 60px;
+    }
+}

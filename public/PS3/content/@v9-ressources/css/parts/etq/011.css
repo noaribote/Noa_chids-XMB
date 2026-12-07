@@ -1,0 +1,94 @@
+
+
+
+
+
+
+
+/* sur coté droit de la searchbar */
+
+
+
+/* .searchselect {
+    position: relative;
+    top: 167.6px;
+    left: 220px;
+    opacity: 0;
+    animation: filterbar 2s ease-in-out 0.2s forwards;
+}
+
+.searchselect select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border-radius: 0;
+    width: 100px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    background-color: var(--background-D);
+    cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    overflow-y: auto;
+  }
+  
+  .searchselect select:hover {
+    border-color: white;
+    box-shadow: 0 0 5px white;
+  }
+  
+  .searchselect select:focus {
+    outline: none;
+    border-color: white;
+    box-shadow: 0 0 5px white;
+  }
+  
+  .searchselect select option {
+    padding: 10px;
+  }
+  
+  .searchselect select .classnonemarkdisplay {
+    color: rgba(255, 255, 255, 0.526);
+  }
+  
+
+  @keyframes filterbar {
+    0% {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    33% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+
+
+  @media screen and (max-width:804px) {
+    .searchselect {
+        left: 120px;
+    }
+  }
+  @media screen and (max-width:402px) {
+    .searchselect {
+        left: 107px;
+    }
+  }
+
+
+  @media screen and (max-width:360px) {
+    .searchselect {
+      left: 87px;
+  }
+}
+@media screen and (max-width:294px) {
+    .searchselect {
+      left: 81px;
+  }
+} */

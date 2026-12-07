@@ -1,0 +1,122 @@
+:root {
+    --background-D:#2d2d2d;
+    --hauteurNAV1: 30px;
+    --hauteurNAV2: 120px;
+    --hauteur180RES: 180px;
+    --colorPASblanc:#F8F8F8;
+    --colorPASblanc2:#e4e4e4;
+    --blue-color:rgb(38, 44, 53);
+    --hight-light:#ea00ff2f;
+    --whiteBLANC:white;
+    --whiteBLANCScripts:white;
+    --whiteBLANC-ART:white;
+    --blackBLACK:black;
+    --footerBACKGROUND:#f1f1f1;
+    --footerPUBESPACE:rgb(230, 230, 230);
+    --colorH1_HyperLinks: rgb(24, 24, 24);
+    --colorHYPERLINKS:rgb(65, 65, 65);
+    --navbarNAV3_BTN:rgb(53, 53, 53);
+    --colourDLH1Cheats: #6a0dad;
+    --modIndicatorYELL:#fbff01;
+    --modIndicatorYELL-shadow:#757575e3;
+    --modIndicatorZM:red;
+    --modIndicatorMUCAP:rgb(97, 161, 0);
+    --jailbreaks-ofw-A: block;
+    --jailbreaks-ofw-B: none;
+    --urlFORchevron: url(/db/images/other/chevron01.jpg);
+}
+
+body {
+    background-color: var(--whiteBLANC);
+    background: var(--whiteBLANC);
+    height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: var(--hight-light);
+    font-family: 'Suez One', serif;
+}
+
+.FlexCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FlexCenter2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+::selection {
+    background-color: #ea00ff; 
+    color: white; 
+}
+
+::-webkit-scrollbar {
+    display: block;
+    width: 5px;
+}
+::-webkit-scrollbar-track {
+    background-color: var(--blue-color);
+}
+::-webkit-scrollbar-thumb {
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(156, 156, 156);
+}
+
+a {
+    user-select: none;
+}
+
+iframe {
+    user-select: none;
+}
+
+button {
+    outline: none;
+}
+
+.hr-vertic {
+    display: block;
+    border: none;
+    border-left: 1px solid hsla(200, 10%, 50%,100);
+    height: 10px;
+    width: 1px;
+    margin: 5px;
+}
+
+.scrolltotop_cls {
+    display: none;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    width: 40px;
+    height: 40px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    border: 1px solid transparent;
+    z-index: 990 !important;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-image: var(--urlFORchevron);
+    background-color: transparent;
+} .scrolltotop_cls:hover {
+    cursor: pointer;
+}
+
+.totalModsMark {
+    background: none;
+    text-decoration: none;
+    border: none;
+    color: white;
+    font-weight: 900;
+}
+

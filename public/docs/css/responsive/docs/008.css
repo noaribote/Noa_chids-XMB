@@ -1,0 +1,17 @@
+@media screen and (max-width:1000px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 0;
+    }
+    nav {
+        display: none;
+        box-shadow: 0 15px 20px black;
+    }
+    #ACls_responsive {
+        display: block;
+        z-index: 100 !important;
+    }
+    main {
+        width: 100%;
+    }
+}

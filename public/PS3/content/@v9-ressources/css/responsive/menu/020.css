@@ -1,0 +1,8 @@
+@media screen and (max-width:439px) {
+  .menu {
+    top: 50%;
+    right: -85px;
+    width: 250px;
+    height: 0;
+  }
+}

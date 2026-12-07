@@ -1,0 +1,5 @@
+@media screen and (max-width:676px) {
+    .img_modmenu3 {
+        transform: rotate(7deg) scale(0.9);
+    }
+}

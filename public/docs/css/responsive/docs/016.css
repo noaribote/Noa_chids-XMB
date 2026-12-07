@@ -1,0 +1,8 @@
+@media screen and (max-width:326px) {
+    .NoteRate {
+        transform: scale(0.90);
+        margin-top: 0;
+    } .NoteRate:hover {
+        transform: scale(0.85);
+    }
+}

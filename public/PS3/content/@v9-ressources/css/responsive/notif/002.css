@@ -1,0 +1,7 @@
+@media screen and (max-width:450px) {
+    .div-pub {
+        transform: scale(0.9);
+        right: 15px;
+        animation: l2oadnotif2 0.5s;
+    }
+}

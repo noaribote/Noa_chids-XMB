@@ -1,0 +1,21 @@
+@media screen and (max-width:846px) {
+    footer {
+        height: 725px;
+    }
+    .footer_options {
+        grid-template-columns: repeat(3, 1fr);  
+    }
+    .footer_div {
+        left: auto;
+        width: 90%;
+    }
+    .discord_footer {
+        width: 90%;
+        top: auto;
+        left: auto;
+        right: auto;
+        bottom: 80px;
+        position: absolute;
+        height: 250px;
+    }
+}

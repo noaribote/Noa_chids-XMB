@@ -1,0 +1,9 @@
+@media screen and (max-width:384px) {
+    .menu-container_als {
+        transform: scale(0.8);
+    }
+    .discordTEXT {
+        padding-right: 80px;
+        font-weight: 700;
+    }
+}

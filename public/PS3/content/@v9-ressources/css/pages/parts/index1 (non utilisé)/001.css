@@ -1,0 +1,317 @@
+.h1title {
+    
+  /* background: -webkit-linear-gradient(#eee, #333);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+
+    color: #f0f0f0;
+    font-size: 80px;
+    position: relative;
+    top: 160px;
+    user-select: none;
+    font-family: 'Suez One', serif;
+}
+.h2title {
+    color: #f0f0f0;
+    font-size: 20px;
+    position: relative;
+    top: 170px;
+    user-select: none;
+    font-family: 'Suez One', serif;
+}
+
+.btn-div-acc {
+    background: none;
+    border: none;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    /* top: 300px; */
+    margin: 15px;
+}
+.bhov1 {
+    transition: 0.2s;
+    transform: scale(1.1);
+    /* transform: scale(1.1) perspective(800px) rotateY(0deg) rotateX(5deg); */
+    /* transform: scale(1.1) perspective(800px) rotateY(20deg) rotateX(10deg); */
+}
+/* .bhov2 {
+    transition: 0.2s;
+    transform: scale(1.1);
+    // transform: scale(1.1) perspective(800px) rotateY(0deg) rotateX(5deg);
+} */
+
+/* .bhov3 {
+    transition: 0.2s;
+    transform: scale(1.1);
+    // transform: scale(1.1) perspective(800px) rotateY(0deg) rotateX(5deg);
+    // transform: scale(1.1) perspective(800px) rotateY(-20deg) rotateX(10deg);
+} */
+.btn-div-acc:hover {
+    transform: none;
+}
+
+
+.btn-div-div-acc {
+    /* height: 280px;
+    width: 250px; */
+    height: 250px;
+    width: 250px;
+    background:var(--background-D);
+    /* background: var(--background-D); */
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.img-div-acc {
+    background:var(--background-D);
+    height: auto;
+    width: 100%;
+    position: relative;
+    object-fit: cover;
+    transform: scale(1.2);
+}
+
+.btn-div-div-GTAacc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 250px;
+    width: 250px;
+    background:var(--background-D);
+    position: relative;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    overflow: hidden;
+}
+.img-div-GTAacc {
+    width: 95%;
+}
+
+/* .h2-div-acc {
+    color: white;
+    font-size: 18px;
+    position: relative;
+    top: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid white;
+    width: 100%;
+    z-index: 2;
+}
+
+.p-div-acc {
+    color: white;
+    position: relative;
+    top: 50px;
+    font-size: 13px;
+    z-index: 2;
+} */
+
+.div1 {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    background: transparent;
+    top: 50px;
+    margin-bottom: -400px;
+    user-select: none;
+    transform: scale(0.8);
+}
+
+.divgab1 {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    background: var(--background-D);
+    height: 500px;
+    width: 250px;
+    top: 5px;
+    z-index: 50;
+    transition: 0.2s;
+}
+.divgab2 {
+    position: absolute;
+    border-radius: 10px;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    /* background: rgba(45, 45, 45, 0.864); */
+    background: var(--background-D);
+    height: 450px;
+    width: 250px;
+    right: 440px;
+    top: 105px;
+    /* transform: perspective(800px) rotateY(-15deg) rotateX(10deg) rotate(15deg); */
+    z-index: 1;
+    transition: 0.2s;
+}
+.divgab3 {
+    position: absolute;
+    border-radius: 10px;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    /* background: rgba(45, 45, 45, 0.864); */
+    background: var(--background-D);
+    height: 450px;
+    width: 250px;
+    left: 440px;
+    top: 105px;
+    /* transform: perspective(800px) rotateY(15deg) rotateX(10deg) rotate(-15deg); */
+    z-index: 1;
+    transition: 0.2s;
+}
+.divgab1:hover {
+    transition: 0.2s;
+    position: relative;
+    top: -15px;
+}
+.divgab2:hover {
+    transition: 0.2s;
+    position: absolute;
+    top: 95px;
+}
+.divgab3:hover {
+    transition: 0.2s;
+    position: absolute;
+    top: 95px;
+}
+
+.img-discord {
+    height: auto;
+    width: 150px;
+    border-radius: 35px;
+}
+
+.h1-discord {
+    color: white;
+    font-size: 25px;
+    width: 95%;
+    position: relative;
+}
+
+.a-discord {
+    color: white;
+    padding: 10px 20px;
+    border: white 2px solid;
+    border-bottom: 5px solid white;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 20px;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.a-discord:hover {
+    border-bottom: 2px solid white;
+}
+
+.div4-tuto {
+    margin: 200px;
+    top: 190px;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    background: var(--background-D);
+    position: relative;
+    width: 100%;
+    height: 250px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div4-1-posit {
+    position: relative;
+    right: 60px;
+}
+.div4-2-posit {
+    position: relative;
+    left: 60px;
+}
+
+
+.div4-1-posit h2 {
+    color: white;
+    text-shadow: none;
+}
+.div4-1-posit h6 {
+    color: white;
+    text-shadow: none;
+}
+
+.div4-2-posit img {
+    height: auto;
+    width: 200px;
+    transform: rotate(5deg);
+    border-radius: 5px;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.527);
+    user-select: none;
+    pointer-events: none;
+    animation: img-div4-tuto 2s infinite;
+}
+
+@keyframes img-div4-tuto {
+    0% {transform: rotate(5deg);}
+    50% {transform: rotate(7deg);}
+    100% {transform: rotate(5deg);}
+}
+
+
+
+
+.FlexCenterCONTENT--1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.divOFallDivsINFORMATIONS {
+    position: relative;
+    top: 200px;
+}
+
+.divContent---001 {
+    width: 550px;
+    height: 250px;
+    top: 80px;
+    position: relative;
+    margin: 10px 0 10px 0;
+    transform: scale(0.7);
+    background:var(--background-D);
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.divAFTERfirstDIV {
+    margin: 200px;
+    width: 90%;
+    border-left: 2px solid white;
+    border-right: 2px solid white;
+}
+
+.iconBACKGROUND {
+    z-index: 21;
+    position: absolute;
+} .iconBACKGROUND i {
+    font-size: 120px;
+    color: rgba(255, 255, 255, 0.116);
+    margin: 0;
+    padding: 0;
+    text-shadow: none;
+    user-select: none;
+}
+
+.divINdivICONbackground {
+    z-index: 22;
+    position: relative;
+} .divINdivICONbackground h1, .divINdivICONbackground h2 {
+    color: white;
+    font-size: 20px;
+}
+

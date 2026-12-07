@@ -1,0 +1,30 @@
+@media screen and (max-width:1300px) {
+    footer {
+        height: 600px;
+    }
+    .footer_options {
+        grid-template-columns: repeat(6, 1fr);  
+    }
+    .footer_div {
+        position: absolute;
+        top: 50px;
+        width: 90%;
+    }
+
+    .discord_footer {
+        width: 40%;
+        height: 300px;
+        bottom: 70px;
+    }
+    
+    .PUB_espace {
+        width: 40%;
+        height: 300px;
+        bottom: 70px;
+    }
+
+    .class_url_footer {
+        top: 25px;
+        opacity: 60%;
+    }
+}

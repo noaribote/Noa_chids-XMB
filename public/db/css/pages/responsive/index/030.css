@@ -1,0 +1,5 @@
+@media screen and (max-width:406px) {
+    .POST_div.notaffectedbyFORresponsive {
+        height: 200px;
+    }
+}

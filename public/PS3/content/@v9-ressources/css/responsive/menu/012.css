@@ -1,0 +1,23 @@
+@media screen and (max-width:914px) {
+  .posit1 {
+      position: absolute;
+      left: 10px;
+      top: 30px;
+  }
+  .FlexCenter22 {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+  }
+  .sect-but-div {
+      position: relative;
+      border-top: 2px solid;
+      border-color: white;
+      box-shadow: none;
+      padding: 25px;
+      max-width: 50%;
+      color: white;
+      margin-bottom: 300px;
+  }
+}

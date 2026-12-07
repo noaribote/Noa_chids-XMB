@@ -1,0 +1,240 @@
+
+
+
+
+
+
+
+
+
+
+.nonemark {
+  background: none;
+  border: none;
+  color: red;
+  text-decoration: none;
+  font-style:italic;
+  font-weight:bold
+}
+.yesmark {
+  background: none;
+  border: none;
+  color: rgb(21, 206, 0);
+  text-decoration: none;
+  font-style:italic;
+  font-weight:bold
+}
+
+
+
+
+.bodyglitchs {
+  animation: glitch 0.1s infinite;
+}
+
+@keyframes glitch {
+  2%, 64% {
+      transform: translate(20px, 0) skew(30deg), rotate(15deg);
+  }
+  4%, 60% {
+      transform: translate(-20px, 0) skew(80deg);
+      filter: contrast(30%);
+  }
+  62% {
+      transform: translate(0, 0) skew(5deg),  scale(2);
+  }
+}
+
+
+.bodynightvision {
+  animation: nv 0.1s infinite forwards;
+
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(45deg, #000 25%, magenta 25%, magenta 75%, #000 75%, #000),
+    linear-gradient(45deg, #000 25%, magenta 25%, magenta 75%, #000 75%, #000);
+  background-size: 20px 20px;
+  background-position: 0 0, 10px 10px;
+  background-repeat: repeat;
+}
+@keyframes nv {
+  0% {
+    filter: drop-shadow(16px 16px 20px green) invert(75%);
+  }
+  50% {
+    filter: drop-shadow(16px 16px 20px green) invert(75%);
+  }
+  100% {
+    filter: drop-shadow(16px 16px 20px green) invert(75%);
+  }
+}
+
+
+
+
+.color1 {
+  /* Original */
+  filter: hue-rotate(70deg);
+}
+
+.color2 {
+  /* Black */
+  filter: grayscale(100%);
+}
+
+.color3 {
+  /* Blue */
+  filter: hue-rotate(0deg);
+}
+
+.color4 {
+  /* Green  */
+  filter: hue-rotate(270deg) brightness(1);
+}
+
+.color5 {
+  /* Pink  */
+  filter: hue-rotate(105deg);
+}
+
+.colorwater {
+  /* water  */
+  filter: hue-rotate(310deg) brightness(1);
+}
+.halloween {
+  /* halloween  */
+  filter: hue-rotate(179deg) brightness(1.2);
+}
+
+.color7 {
+  filter: hue-rotate(30deg); 
+}
+
+.color8 {
+  animation: darkmodesdd 0.1s infinite;
+}
+
+@keyframes darkmodesdd {
+  0% {filter: hue-rotate(0) brightness(100) grayscale(100%);}
+  100% {filter: hue-rotate(0) brightness(0.8) grayscale(100%);}
+}
+
+.color6 {
+  animation: rainbow122 30s infinite;
+}
+
+@keyframes rainbow122 {
+  0% {
+    filter: hue-rotate(360deg) brightness(1);
+  }
+  13% {
+    filter: hue-rotate(320deg) brightness(1);
+  }
+  26% {
+    filter: hue-rotate(280deg) brightness(1);
+  }
+  39% {
+    filter: hue-rotate(240deg) brightness(1);
+  }
+  52% {
+    filter:hue-rotate(200deg) brightness(1);
+  }
+  65% {
+    filter: hue-rotate(160deg) brightness(1);
+  }
+  78% {
+    filter: hue-rotate(120deg) brightness(1);
+  }
+  91% {
+    filter: hue-rotate(80deg) brightness(1);
+  }
+  100% {
+    filter: hue-rotate(40deg) brightness(1);
+  }
+}
+
+
+/* a retenir (vert-bleu ocean) */
+/* filter: hue-rotate(315deg) brightness(1); */
+
+
+
+.color21 {
+  /* Original */
+  border-top-color: #fff;
+  border-bottom-color: #fff;
+}
+
+.color22 {
+  /* Black */
+  border-top-color: black;
+  border-bottom-color: black;
+}
+
+.color23 {
+  /* Blue */
+  border-top-color: blue;
+  border-bottom-color: blue;
+}
+
+.color24 {
+  /* Green  */
+  border-top-color: greenyellow;
+  border-bottom-color: greenyellow;
+}
+
+.color25 {
+  /* Pink  */
+  border-top-color: rgb(255, 58, 209);
+  border-bottom-color: rgb(255, 58, 209);
+}
+
+.color26 {
+  animation: rainbow1 30s infinite;
+}
+
+@keyframes rainbow1 {
+  0% {
+    border-top-color: red;
+    border-bottom-color: red;
+  }
+  13% {
+    border-top-color: yellow;
+    border-bottom-color: yellow;
+  }
+  26% {
+    border-top-color: greenyellow;
+    border-bottom-color: greenyellow;
+  }
+  39% {
+    border-top-color: green;
+    border-bottom-color: green;
+  }
+  52% {
+    border-top-color: aqua;
+    border-bottom-color: aqua;
+  }
+  65% {
+    border-top-color: blue;
+    border-bottom-color: blue;
+  }
+  78% {
+    border-top-color: magenta;
+    border-bottom-color: magenta;
+  }
+  91% {
+    border-top-color: pink;
+    border-bottom-color: pink;
+  }
+  100% {
+    border-top-color: red;
+    border-bottom-color: red;
+  }
+}
+
+
+hr {
+  border-color: rgba(194, 194, 194, 0.912);
+}
+

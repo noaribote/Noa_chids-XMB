@@ -1,0 +1,5 @@
+@media screen and (max-width:1140px) {
+  .sect-but-div {
+      max-width: 63%;
+  }
+}

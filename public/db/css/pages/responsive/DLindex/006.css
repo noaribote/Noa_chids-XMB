@@ -1,0 +1,11 @@
+@media screen and (max-width:967px) {
+    .h1-cheats {
+        font-size: 15px;
+    }
+    .p-cheats {
+        font-size: 12px;
+    }
+    .video-div-cheats {
+        height: auto;
+    }
+}

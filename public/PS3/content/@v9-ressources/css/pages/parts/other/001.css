@@ -1,0 +1,73 @@
+.sect-divs-a {
+    position: relative;
+    top: 180px;
+
+}
+
+.a-div-s {
+    pointer-events: all;
+    user-select: none;
+    text-decoration: none;
+    color: white;
+    translate:initial;
+    position: relative;
+    margin: 50px;
+    transform: scale(1.25);
+    transition: 0.2S;
+    cursor:pointer;
+}
+
+.a-div-s:hover {
+    transition: 0.2S;
+    animation: animADIVSHOVER 0.2s forwards;
+}
+
+@keyframes animADIVSHOVER {
+    0%{
+        bottom: 0;
+    }
+    100%{
+        bottom: 10px;
+    }
+}
+
+.a-div2-s {
+    color: white;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    background: var(--background-D);
+    /* border-radius: 10px; */
+    height: 200px;
+    width: 250px;
+}
+
+.a-div112img-s {
+    position: relative;
+    /* top: 10px; */
+    margin-bottom: 5px;
+}
+
+.img-devsect {
+    height: auto;
+    width: 100%;
+    pointer-events: none;
+    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
+    border-bottom: 3px solid white;
+}
+
+.a-div221txt-s {
+    top: 10px;
+    margin-bottom: 10px;
+}
+.a-div221txt-s h3 {
+    position: relative;
+    top: 30px;
+}
+
+.FlexCenter21 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+

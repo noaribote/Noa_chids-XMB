@@ -1,0 +1,5 @@
+@media screen and (max-width:400px) {
+    .searchselect select {
+        width: 270px;
+    }
+  }

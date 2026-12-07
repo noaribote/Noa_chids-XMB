@@ -1,0 +1,5 @@
+@media screen and (max-width:606px) {
+  .narvetbutton2 {
+    transform: scale(0.9);
+  }
+}

@@ -1,0 +1,9 @@
+@media screen and (max-width: 430px) {
+    h1 {
+        font-size: calc(100vw * 0.1);
+    }
+
+    h2 {
+        font-size: calc(100vw * 0.08);
+    }
+}

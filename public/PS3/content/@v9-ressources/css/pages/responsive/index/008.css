@@ -1,0 +1,9 @@
+@media screen and (max-width:658px) {
+    .h1title {
+        font-size: 45px;
+    }
+    .btn-div-acc {
+        transform: scale(0.9);
+        margin: 0 0 0 0;
+    }
+}

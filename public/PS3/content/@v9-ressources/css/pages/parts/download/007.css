@@ -1,0 +1,38 @@
+
+
+.zombies-mod {
+    color: red;
+    border: transparent;
+    background: transparent;
+}
+
+.camp-mod {
+    color: greenyellow;
+    border: transparent;
+    background: transparent;
+}
+
+.bder::marker {
+    content: " ";
+}
+
+.france-flag-mc {
+    width: 30px;
+}
+
+.logo-jailbreaks {
+    height: auto;
+    user-select: none;
+    pointer-events: none;
+    position: absolute;
+    width: 50px;
+}
+
+.logo-jailbreaks-specievil {
+    height: auto;
+    user-select: none;
+    pointer-events: none;
+    position: absolute;
+    width: 100px;
+}
+

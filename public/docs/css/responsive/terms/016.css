@@ -1,0 +1,18 @@
+@media print {
+    @page {
+        size: A4;
+        margin: 20mm;
+    }
+    .div1 {
+        position: relative;
+        width: 100%;
+    }
+    .div2 {
+        position: relative;
+        width: 100%;
+        margin-top: 150px;
+    }
+    #impressBTN {
+        display: none;
+    }
+}

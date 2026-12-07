@@ -1,0 +1,5 @@
+@media screen and (max-width:344px) {
+    .a-div-s {
+    transform: scale(1);
+}
+}

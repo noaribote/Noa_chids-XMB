@@ -1,0 +1,63 @@
+
+
+.posit-sect-games {
+    position: absolute;
+    top: 250px;
+    z-index: 70;
+}
+
+
+.cache {
+    display: block;
+}
+
+.cache a {
+    height: 225px;
+    width: 200px;
+}
+
+.searchselect {
+    position: relative;
+    top: 150px;
+}
+
+/* Style pour le menu déroulant */
+.searchselect select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border-radius: 0;
+    width: 500px;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+    background-color: var(--background-D);
+    cursor: pointer;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    overflow-y: auto; /* Ajoutez ceci pour activer la barre de défilement */
+  }
+  
+  /* Style au survol */
+  .searchselect select:hover {
+    border-color: white;
+    box-shadow: 0 0 5px white;
+  }
+  
+  /* Style lorsqu'il est ouvert */
+  .searchselect select:focus {
+    outline: none;
+    border-color: white;
+    box-shadow: 0 0 5px white;
+  }
+  
+  /* Style de la liste déroulante */
+  .searchselect select option {
+    padding: 10px;
+  }
+  
+  
+  
+
+
+  

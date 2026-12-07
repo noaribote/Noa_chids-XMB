@@ -1,0 +1,16 @@
+@media screen and (max-width:655px) {
+    .div4-tuto {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 350px;
+    }
+    .div4-1-posit {
+        right: 0;
+    }
+    .div4-2-posit {
+        top: 34px;
+        left: 0;
+    }
+}

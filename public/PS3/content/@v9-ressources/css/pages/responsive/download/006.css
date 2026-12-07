@@ -1,0 +1,5 @@
+@media screen and (max-width:314px) {
+    .OFFforrespon {
+        transform: scale(0.7);
+    }
+}

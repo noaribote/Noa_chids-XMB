@@ -1,0 +1,17 @@
+@media screen and (max-width:559px) {
+    .searchselectElements {
+        left: 50%;
+    }
+    .searchselectElements select {
+        width: 120px;
+        background-color: transparent;
+    }
+    #searchbarElements{
+        width: 70%;
+        left: 5px;
+    }
+    #searchbarElementsSCRIPTS{
+        width: 70%;
+        left: 5px;
+    }
+}

@@ -1,0 +1,24 @@
+@media screen and (max-width:566px) {
+    .POST_div {
+        --heightMAIN-POSTDIV-times:40px;
+        height: 150px;
+        padding: var(--heightMAIN-POSTDIV-times) 0;
+    }
+    .div_modmenuTEXT div {
+        width: 100%;
+        top: var(--heightMAIN-POSTDIV-times);
+    }
+    .div_modmenuTEXT div h1 {
+        font-size: 30px;
+        padding: 0 25px 0 25px;
+    }
+    .div_modmenuTEXT div p {
+        padding: 0 25px 0 25px;
+    }
+    .div_modmenu .img_modmenu3 {
+        display: none;
+    }
+    .div_modmenu {
+        display: none;
+    }
+}

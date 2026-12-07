@@ -1,0 +1,5 @@
+@media (hover: hover) {
+    .dropdown-container:hover .dropdown {
+        display: block;
+    }
+}

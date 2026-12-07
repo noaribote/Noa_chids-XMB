@@ -1,0 +1,17 @@
+@media screen and (max-width:502px) {
+  .narvetbutton2 {
+    transform: scale(0.7);
+  }
+  .narvetbutton {
+    transform: scale(0.8);
+  }
+  .ClassDiv124 {
+    position: absolute;
+    width: 250px;
+    bottom: -120px;
+    height: 100px;
+    border: 1px solid rgba(255, 255, 255, 0.626);
+    box-shadow: 0 0 20px rgb(244, 92, 255);
+    border-radius: 10px;
+  }
+}

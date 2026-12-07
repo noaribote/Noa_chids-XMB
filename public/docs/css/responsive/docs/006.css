@@ -1,0 +1,5 @@
+@media screen and (max-width:1230px) {
+    .grid_diplayed_elts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

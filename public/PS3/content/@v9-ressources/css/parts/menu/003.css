@@ -1,0 +1,49 @@
+
+.OFFelement {
+  display: none;
+  color: white;
+}
+.sect-but-div {
+  position: relative;
+  top: 60px;
+  border-top: 2px solid;
+  border-color: white;
+  /* border-color: #9506a2; */
+  box-shadow: -1px -2px 10px black;
+  padding: 25px;
+  max-width: 50%;
+  color: white;
+}
+
+.posit1 {
+  position: absolute;
+  left: 50px;
+  z-index: 999;
+}
+.FlexCenter22 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.butt-down-a {
+  user-select: none;
+  background: white;
+  border: 1px solid transparent;
+  color: black;
+  cursor: pointer;
+  text-decoration: none;
+  border-radius: 2px;
+  padding: 1.5px;
+  padding-left: 5px;
+  padding-right: 5px;
+  z-index: 99;
+  font-size: 13.5px;
+}
+
+.butt-down-a:hover {
+  border: 1px solid white;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.759);
+  transition: 0.2s;
+  color: white;
+}

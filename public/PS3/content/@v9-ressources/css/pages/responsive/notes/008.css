@@ -1,0 +1,9 @@
+@media screen and (max-width:326px) {
+    .div-comms {
+        width: 250px;
+        height: 320px;
+    }
+    .h1-cms {
+        left: 35px;
+    }
+}

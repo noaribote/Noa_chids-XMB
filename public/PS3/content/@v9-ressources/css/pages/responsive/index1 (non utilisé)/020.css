@@ -1,0 +1,8 @@
+@media screen and (max-width:700px) {
+    .div4-1-posit {
+        right: 10px;
+    }
+    .div4-2-posit {
+        left: 10px;
+    }
+}

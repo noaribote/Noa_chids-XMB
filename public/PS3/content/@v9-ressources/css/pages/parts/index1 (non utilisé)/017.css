@@ -1,0 +1,14 @@
+
+
+.FlexCenterRes2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.CenterOf3features {
+    transform: scale(0.7);
+    position: relative;
+    top: 250px;
+}
+

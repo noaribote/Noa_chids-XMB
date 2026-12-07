@@ -1,0 +1,16 @@
+@media screen and (max-width:426px) {
+    .div-comms {
+        width: 300px;
+        height: 280px;
+    }
+    .h1-cms {
+        left: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .markforcoms {
+        display: none;
+    }
+}

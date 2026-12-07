@@ -1,0 +1,6 @@
+@media (prefers-color-scheme: light) {
+    body {
+        -webkit-tap-highlight-color: #ea00ff2f;
+        filter: invert(0%) !important;
+    }
+}

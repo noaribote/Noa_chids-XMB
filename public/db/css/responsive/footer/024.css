@@ -1,0 +1,5 @@
+@media screen and (max-width:430px) {
+    .class_url_footer {
+        display: none;
+    }
+}

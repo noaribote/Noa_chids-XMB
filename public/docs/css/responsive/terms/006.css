@@ -1,0 +1,5 @@
+@media screen and (max-width:643px) {
+    h1 {
+        transform: scale(0.9);
+    }
+}

@@ -1,0 +1,11 @@
+@media screen and (max-width:804px) {
+    #searchbar{
+        padding-right: 150px;
+    }
+    .FlexCenter2Responsive {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}

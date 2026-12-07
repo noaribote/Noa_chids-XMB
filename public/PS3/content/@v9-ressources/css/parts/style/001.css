@@ -1,0 +1,209 @@
+:root {
+    --real-vh: 100vh; /* Valeur par défaut */
+    --background-D:#2d2d2d;
+    --background-B:#ba2cc7;
+    --border-G:rgba(255, 255, 255, 0.585);
+    --background-GG:rgb(29, 29, 29);
+}
+
+* {
+    margin: 0;
+    /* background-repeat: no-repeat; */
+    /* border: 1px dashed white; */
+    /* background: linear-gradient(to bottom left, black, red); */
+}
+
+body {
+    /* original  */
+    background: linear-gradient(to bottom left,var(--background-B) 20% 30%,var(--background-GG) 20% 80%,#b595ff 20% 30%);
+
+    /* Halloween */
+    /* background: linear-gradient(to bottom left,orange 20% 30%,rgb(29, 29, 29) 20% 80%,rgb(190, 125, 3) 20% 30%); */
+    /* background-image: url('../../../img/backgrounds/halloween.jpg'); */
+    
+    /* 14 JUILLET */
+    /* background: linear-gradient(to right,blue,white,red); background-image: url('../../../img/backgrounds/frflag.jpg'); background-size:100% 100%; background-repeat: no-repeat; */
+    
+    /* NOEL (23/12 au 26/12) */
+    /* background: linear-gradient(to bottom,rgb(18, 18, 46),rgb(1, 2, 42)); background-image: url('../../../img/backgrounds/noel.jpg'); background-size:100% 100%; background-repeat: no-repeat; */
+    
+    /* ST Valentin (14/02) */
+    /* background: linear-gradient(to bottom,rgb(46, 27, 18),rgb(42, 25, 1)); background-image: url('../../../img/backgrounds/STvalentin.jpg'); background-size:100% 100%; background-repeat: no-repeat; */
+
+    /* random  */
+    /* background: linear-gradient(217deg, #b595ff, rgba(255,0,0,0) 70.71%), linear-gradient(127deg,  var(--background-B), rgba(0,255,0,0) 70.71%), linear-gradient(336deg, rgba(241, 241, 244, 0.8), rgba(0,0,255,0) 70.71%); */
+
+    background-color: var(--background-D);
+    background-attachment: fixed;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100dvh;
+    height: var(--real-vh);
+    background-attachment: fixed;
+    /* position: relative; */
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: #ea00ff2f;
+
+
+    /* AVRIL  */
+    /* animation: colorbackground-for-loading 1s infinite; */
+}
+@keyframes colorbackground-for-loading {
+    0%{background: rgba(255, 0, 0, 0.764);}
+    100%{background: rgba(0, 0, 0, 0.573);}
+}
+/* 
+#particles-js {
+    display: block;
+    position: fixed;
+    z-index: 90;
+} */
+
+img {
+    pointer-events: none;
+}
+
+    #background-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajuste la taille de la vidéo pour remplir complètement son conteneur */
+    z-index: -1; /* Place la vidéo en arrière-plan */
+    bottom: 0;
+    right: 0;
+    display: none;
+  }
+
+html {
+    filter: invert(0%) !important;
+}
+
+li::marker {
+    content: none;    
+}
+
+.eventsnone {
+    pointer-events: none;
+    user-select: none;
+}
+::selection {
+    background-color: #ea00ff; 
+    color: white; 
+}
+/* ::-webkit-scrollbar {
+    display: none;
+} */
+::-webkit-scrollbar {
+    display: block;
+    width: 5px;
+}
+::-webkit-scrollbar-track {
+    background-color: var(--background-D);
+}
+::-webkit-scrollbar-thumb {
+    background-color: grey;
+    /* background-color: #ea00ff; */
+    border-radius: 1px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(177, 177, 177);
+    /* background-color: #f17ffb; */
+}
+
+a {
+    user-select: none;
+}
+
+.FlexCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FlexCenter2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    user-select: none;
+}
+
+iframe {
+    user-select: none;
+}
+
+
+p {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+h1 {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+h2 {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+h3 {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+h4 {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+h5 {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+h6 {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+li {
+    text-shadow: -1px -1px 0 black, 1px -1px 0 black, -1px 1px 0 black, 1px 1px 0 black;
+}
+
+
+.animationload {
+    animation: load 2s infinite;
+  }
+
+  @keyframes load {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+
+
+
+
+
+
+
+/* pages */
+
+#INDEX {
+    display: block;
+}
+#MODS {
+    display: none;
+}
+#ISO {
+    display: none;
+}
+#SCRIPTS {
+    display: none;
+}
+#NOTES {
+    display: none;
+}
+#OTHER {
+    display: none;
+}
+
+

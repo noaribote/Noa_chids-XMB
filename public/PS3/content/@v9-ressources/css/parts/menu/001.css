@@ -1,0 +1,157 @@
+  header {
+    display: none;
+  }
+
+  header.openheader {
+    display: block;
+  }
+  
+  .menu {
+    position: fixed;
+    top: 50%;
+    right: 125px;
+    transform: translate(-50%, -50%);
+    width: 250px;
+    height: 0;
+    border-radius: 0;
+    opacity: 0;
+    background-color: rgba(0, 0, 0, 0.834);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.529);
+    z-index: 2;
+    border: 4px solid rgb(0, 0, 0);
+    border-top: 30px solid #fff;
+    /* border-top: 30px solid rgb(170, 0, 255); */
+    border-bottom: 30px solid #fff;
+    /* border-bottom: 30px solid rgb(170, 0, 255); */
+    box-sizing: border-box; 
+    transition: height 0.3s ease, opacity 0.3s ease, z-index 0s 0.3s;
+    user-select: none;
+  }
+  
+  .menu.open {
+    height: 100%;
+    opacity: 1;
+    z-index: 100;
+    transition: height 0.3s ease, opacity 0.3s ease;
+    overflow: auto;
+  }
+
+  .menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .menu-content {
+    padding: 20px;
+  }
+
+  .menu-content .premiumversonbtn {
+    color: yellow;
+  }
+  
+  .menu-content .premiumversonbtn:hover {
+    color: rgb(144, 144, 0);
+  }
+  .PremiumVersion {
+    color: rgba(255, 255, 255, 0.378);
+    font-size: 11px;
+    position: fixed;
+    bottom: 2px;
+    left: 2px;
+  }
+
+  .menu-content button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 8px;
+    margin-bottom: 5px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+  }
+
+  .menu-content button:hover {
+    color: black;
+    background-color: #fff;
+    border: none;
+    /* background-color: rgb(170, 0, 255); */
+  }
+
+
+
+  .menu-content button:focus > .iconhover {
+    color: rgb(14, 227, 14);
+  }
+  /* .menu-content button:enabled > .iconhover {
+    color: rgb(14, 227, 14);
+  }
+  .menu-content button:disabled > .iconhover {
+    color: red;
+  } */
+
+  #divdisplaynonefuture {
+    display: block;
+  }
+
+  #selftmenuss {
+    display: none;
+  }
+  #recoverymenuss {
+    display: none;
+  }
+  #playersmenus {
+    display: none;
+  }
+  #debugsettings {
+    display: none;
+  }
+  #creditsmenus {
+    display: none;
+  }
+  #modelchangermenu {
+    display: none;
+  }
+  #playermenuplayer {
+    display: none;
+  }
+  #webmenu {
+    display: none;
+  }
+  #trollmenu {
+    display: none;
+  }
+  #menusett {
+    display: none;
+  }
+  #premimenu {
+    display: none;
+  }
+  #premimenu2 {
+    display: none;
+  }
+  #changelogs {
+    display: none;
+  }
+
+  .iconhover {
+      color: red;
+      z-index: 999 !important;
+  }
+
+.img-clss-div-div {
+  position: relative;
+}
+  .img-clss-div {
+    /* background: #fff; */
+    /* background: rgb(170, 0, 255); */
+    background: transparent;
+    padding-bottom: 5px;
+    z-index: 900;
+    position: relative;
+  }
+
+  .img-clss {
+    width: 225px;
+  }
+

@@ -1,0 +1,80 @@
+:root {
+    --fontsize-text:14px;
+}
+
+#impressBTN {
+    background: none;
+    color: black;
+    border: none;
+    position: fixed;
+    top: 10px;
+    right: 50px;
+    font-size: 15px;
+}
+#impressBTN:hover {
+    cursor: pointer;
+}
+
+body {
+    background: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.GRANDTITRECGU {
+    font-size: 35px;
+}
+
+h1 {
+    color: rgb(34, 34, 180);
+    /* color: #a526ff; */
+    font-size: 20px;
+    margin-bottom: 40px;
+    margin-top: 40px;
+}
+
+p {
+    color: black;
+    font-size: var(--fontsize-text);
+    margin: 5px;
+}
+
+a {
+    color: rgb(104, 104, 255);
+    text-decoration: none;
+    font-size: var(--fontsize-text);
+    /* color: #c26cff; */
+}
+a:hover {
+    color: rgba(104, 104, 255, 0.552);
+    text-decoration: underline;
+    /* color: #a526ff; */
+}
+
+label {
+    font-size: var(--fontsize-text);
+}
+
+.FlexCenter {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.FlexCenter2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div1 {
+    position: relative;
+    width: 50%;
+}
+.div2 {
+    position: relative;
+    width: 50%;
+    margin-top: 150px;
+}
+

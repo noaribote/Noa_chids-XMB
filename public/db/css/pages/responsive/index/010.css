@@ -1,0 +1,11 @@
+@media screen and (max-width:958px) {
+    .pub_globcls {
+        display: none;
+    }
+    .video_pub_element {
+        border-radius: 15px;
+    }
+    .pub_youtubevideos {
+        width: 100%;
+    }
+}

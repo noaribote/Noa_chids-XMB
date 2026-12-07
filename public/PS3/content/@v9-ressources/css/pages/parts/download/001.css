@@ -1,0 +1,381 @@
+.FixxGridMenu {
+    position: relative;
+    top: 300px;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    z-index: 65 !important;
+}
+
+.hidden {
+    display: none;
+}
+
+/* .hiddenReverse {
+    display: none;
+} */
+
+.SeeMore {
+    position: relative;
+    color: white;
+    margin: 0;
+    padding: 10px 20px;
+    border: white 2px solid;
+    border-bottom: 5px solid white;
+    margin-top: 0;
+    border-radius: 5px;
+    bottom: 20px;
+    font-size: 15px;
+    text-decoration: none;
+    background: var(--background-D);
+    /* background: transparent; */
+    cursor: pointer;
+}
+
+.SeeMore:hover {
+    border-bottom: 2px solid white;
+    margin-top: 3.2px;
+    cursor: pointer;
+}
+
+.FlexCenter2Responsive {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.div-cheats {
+    position: relative;
+    border: 2px solid var(--border-G);
+    box-shadow: 0 0 1px white;
+    background: var(--background-D);
+    height: 350px;
+    width: 240px;
+    margin-bottom: 60px;
+    margin-left: 10px;
+    margin-right: 10px;
+    transition: 0.2s;
+}
+
+.div-cheats:hover {
+    transition: 0.2s;
+    transform: scale(1.05);
+    /* transform: scale(1.05) perspective(500px) rotateY(-5deg) rotateX(5deg); */
+}
+
+.div-div-h1andp {
+    position: relative;
+    top: 30px;
+    margin-bottom: 60px;
+}
+
+.video-div-cheats {
+    position: relative;
+    top: -15px;
+}
+
+.h1-cheats {
+    color: white;
+    font-size: 19px;
+    position: relative;
+    top: -20px;
+    text-transform: uppercase;
+}
+
+.p-cheats {
+    position: relative;
+    color: rgba(255, 255, 255, 0.795);
+    font-size: 13px;
+    top: -20px;
+    font-style: italic;
+    text-transform: uppercase;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .btn-cheats {
+    background: none;
+    color: white;
+    position: absolute;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    border: 2px solid white;
+    border-bottom: 5px solid white;
+    padding: 5px 15px;
+    width: 160px;
+    margin: 10px;
+    bottom: 0px;
+}
+
+.btn-cheats:hover {
+    border-bottom: 2px solid white;
+} */
+.btn-cheats {
+    color: white;
+    position: absolute;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    border-left: 2px solid white;
+    border-top: 2px solid white;
+    border-right: 2px solid white;
+    border-bottom: 5px solid white;
+    padding: 5px 15px;
+    width: 160px;
+    margin: 10px;
+    bottom: 0px;
+  height: 40px;
+  font-weight: 500;
+  background: transparent;
+  transition: all 0.2s ease;
+  display: inline-block;
+   box-shadow:inset 2px 2px 2px 0px rgba(255,255,255,.5),
+   7px 7px 20px 0px rgba(0,0,0,.1),
+   4px 4px 5px 0px rgba(0,0,0,.1);
+  outline: none;
+  text-decoration: none;
+}
+
+.btn-cheats:after {
+  position: absolute;
+  content: "";
+  width: 0;
+  height: 100%;
+  top: 0px;
+  left: 0;
+  direction: rtl;
+  z-index: 1;
+  box-shadow:
+   -5px -5px 20px 0px #fff9,
+   -4px -4px 5px 0px #fff9,
+   5px 5px 20px 0px #0002,
+   4px 4px 5px 0px #0001;
+  transition: all 0.3s ease;
+}
+
+.btn-cheats:hover {
+    border-bottom: 2px solid white;
+}
+.btn-cheats:hover:after {
+  left: auto;
+  right: 0;
+  width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.bestmenuidiquator {
+    color: #fff530;
+    animation: animationbestsprx 1s infinite;
+    text-shadow: -1px -1px 4px #ffffff7b, 1px -1px 4px #ffffff7b, -1px 1px 4px #ffffff7b, 1px 1px 4px #ffffff7b;
+}
+
+@keyframes animationbestsprx {
+    0% {text-shadow: -1px -1px 4px #ffffff7b, 1px -1px 4px #ffffff7b, -1px 1px 4px #ffffff7b, 1px 1px 4px #ffffff7b;}
+    50% {text-shadow: -1px -1px 10px #ffffff7b, 1px -1px 10px #ffffff7b, -1px 1px 10px #ffffff7b, 1px 1px 10px #ffffff7b;}
+    100% {text-shadow: -1px -1px 4px #ffffff7b, 1px -1px 4px #ffffff7b, -1px 1px 4px #ffffff7b, 1px 1px 4px #ffffff7b;}
+}
+
+/* .btn-navabe {
+    background: none;
+    color: white;
+    position: absolute;
+    bottom: -160px;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    border: 2px solid white;
+    border-bottom: 5px solid white;
+    padding: 10px 20px;
+    width: 80%;
+}
+.btn-navabe:hover {
+    border-bottom: 2px solid white;
+} */
+
+.img-cheats-cls {
+    position: relative;
+    top: 100px;
+    user-select: none;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 0;
+}
+
+.img-cheats-cls img {
+    height: auto;
+    width: 200px;
+    user-select: none;
+    pointer-events: none;
+}
+.img-cheats-cls .speci-img-cls {
+    height: auto;
+    width: 150px;
+    user-select: none;
+    pointer-events: none;
+}
+
+
+
+#searchbar{
+    translate: all;
+    top: 250px;
+    position: absolute;
+    padding:10px;
+    padding-right: 350px;
+    border-radius: 5px;
+    background: var(--background-D);
+    border: 1px solid var(--border-G);
+    font-size: 15px;
+    color: white;
+    outline: 1px solid transparent;
+    opacity: 0;
+    animation: appsearchbar 2s ease-in-out 0.2s forwards;
+}
+
+#searchbar::placeholder {
+    color: white;
+}
+
+@keyframes appsearchbar {
+    0% {
+      opacity: 0;
+      transform: translateY(-50px);
+    }
+    33% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+#searchbar:focus{
+    outline: 2px solid white;
+    box-shadow: 0 0 4px white;
+}
+
+
+
+
+
+.OFFelement {
+    display: none;
+}
+
+.OFFforrespon {
+    transform: scale(1);
+}
+
+
+.OFFdiv1 {
+    height: 125px;
+    width: 370px;
+    background: white;
+    position: relative;
+    top: 310px;
+
+    animation: winderr 0.2s forwards;
+    opacity: 0;
+}
+
+@keyframes winderr {
+    0% {
+        opacity: 0;
+        transform: scale(0);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.OFFdiv2 {
+    position: relative;
+    top: 15px;
+}
+
+.OFFh1 {
+    color: black;
+    font-size: 11px;
+    position: relative;
+    top: 5px;
+    left: 10px;
+    text-shadow: none;
+}
+
+.OFFp {
+    text-shadow: none;
+    color: black;
+    font-size: 12px;
+}
+
+.OFFFooter {
+    width: 100%;
+    height: 30px;
+    position: absolute;
+    bottom: 0;
+    background: rgb(239, 239, 239);
+}
+
+.OFFimg {
+    height: 30px;
+    width: 30px;
+    margin: 10px;
+    user-select: none;
+    pointer-events: none;
+}
+
+.redirectionButtonCLS {
+    border: 2px solid rgb(0, 115, 255);
+    color: black;
+    background: rgb(201, 201, 201);
+    font-size: 10px;
+    padding: 3px;
+    padding-left: 20px;
+    padding-right: 20px;
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.redirectionButtonCLS:hover {
+    border: 1px solid rgb(0, 115, 255);
+    background: rgb(195, 210, 229);
+    bottom: 6px;
+    right: 11px;
+}
+

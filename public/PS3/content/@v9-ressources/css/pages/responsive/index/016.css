@@ -1,0 +1,16 @@
+@media screen and (max-width:431px) {
+    .divContent---001 {
+        width: 350px;
+        height: 250px;
+        position: relative;
+        margin: 0 10px 0 10px;
+        transform: scale(0.7);
+    }
+    .divContent---002 {
+        width: 350px;
+        height: 250px;
+        position: relative;
+        margin: 0 10px 0 10px;
+        transform: scale(0.7);
+    }
+}

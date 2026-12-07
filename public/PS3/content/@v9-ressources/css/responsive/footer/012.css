@@ -1,0 +1,20 @@
+@media screen and (max-width:797px) {
+    .p-footer {
+        display: none;
+    }
+    footer {
+        height: 750px;
+    }
+    .posit-discord-ifrm {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        right:auto;
+        bottom: -160px;
+    }
+    .Responsiveiframefooter {
+        z-index: 5;
+        height: 350px;
+    }
+}

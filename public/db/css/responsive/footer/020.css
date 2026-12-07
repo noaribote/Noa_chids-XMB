@@ -1,0 +1,8 @@
+@media screen and (max-width:524px) {
+    footer {
+        height: 850px;
+    }
+    .footer_options {
+        grid-template-columns: repeat(2, 1fr);  
+    }
+}

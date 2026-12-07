@@ -1,0 +1,214 @@
+/* Première partie */
+
+header nav #nav1 {
+    height: var(--hauteurNAV1);
+    width: 100%;
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: var(--whiteBLANC);
+    color: var(--whiteBLANC);
+    user-select: none;
+    z-index: 92 !important;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(134, 134, 134, 0.493);
+}
+
+.nc_param_i {
+    border-radius: 50%;
+    height: auto;
+    width: 25px;
+    position: absolute;
+    top: 5px;
+    right: 250px;
+    color: var(--blackBLACK);
+    border: none;
+    font-size: medium;
+    background: none;
+} .nc_param_i:hover {
+    cursor: pointer;
+} .nc_param_i .cls_icon_param {
+    opacity: 100%;
+}
+
+.nc_icon {
+    border-radius: 50%;
+    height: auto;
+    width: 25px;
+    position: absolute;
+    top: 2.5px;
+    right: 200px;
+}
+
+
+
+
+/* Deuxième partie */
+
+header nav #nav2 {
+    height: var(--hauteurNAV2);
+    width: 100%;
+    position: absolute;
+    top: var(--hauteurNAV1);
+    right: 0;
+    background: var(--whiteBLANC);
+    color: var(--whiteBLANC);
+    user-select: none;
+    z-index: 90 !important;
+    overflow: hidden;
+    border: none;
+}
+.nav2_div1 {
+    position: relative;
+    height: var(--hauteurNAV2);
+    width: 30%;
+    /* background: yellow; */
+}
+.nav2_div2 {
+    position: relative;
+    height: var(--hauteurNAV2);
+    width: 40%;
+    /* background: blue; */
+}
+.nav2_div3 {
+    position: relative;
+    height: var(--hauteurNAV2);
+    width: 30%;
+    /* background: red; */
+}
+
+.btn_navbarResponsive {
+    display: none;
+    color: var(--blackBLACK);
+    position: absolute;
+    right: 15px;
+    border:none;
+    background: transparent;
+    padding: 10px;
+    font-size: 25px;
+    top: 0;
+    font-weight: 900;
+    text-decoration: none;
+    transition: 0.2s;
+    transform: scale(1);
+} .btn_navbarResponsive:hover {
+    color: rgba(0, 0, 0, 0.437);
+    transition: 0.2s;
+    transform: scale(0.92);
+    cursor: pointer;
+}
+
+
+#ReplaceTextResponsive {display: block;}
+#ReplaceTextResponsive0 {display: none;}
+
+.a_Title {
+    color: var(--blackBLACK);
+    position: absolute;
+    right: 30px;
+    padding: 10px;
+    height: 40px;
+    font-size: 30px;
+    top: 15px;
+    font-weight: 900;
+    text-decoration: none;
+} .a_Title:hover {
+    cursor: pointer;
+}
+.a_Title0 {
+    color: var(--blackBLACK);
+    position: absolute;
+    left: 15px;
+    padding: 10px;
+    font-size: 25px;
+    top: 0;
+    font-weight: 900;
+    text-decoration: none;
+    transition: 0.2s;
+    transform: scale(1);
+} .a_Title0:hover {
+    color: rgba(0, 0, 0, 0.437);
+    transition: 0.2s;
+    transform: scale(0.92);
+    cursor: pointer;
+}
+
+
+
+/* Troisième partie */
+
+header nav #nav3 {
+    height: var(--hauteurNAV1);
+    width: 100%;
+    position: absolute;
+    top: var(--hauteurNAV2);
+    right: 0;
+    background: var(--whiteBLANC);
+    color: var(--whiteBLANC);
+    user-select: none;
+    z-index: 91 !important;
+    border-top: 1px solid rgba(134, 134, 134, 0.493);
+} header nav #nav3 button {
+    background: none;
+    border: none;
+    text-decoration: none;
+    color: var(--navbarNAV3_BTN);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 15px;
+} header nav #nav3 button:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+@keyframes rotateXX {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(180deg);
+    }
+  }
+.close {
+    display: none;
+    color: var(--blackBLACK);
+    top: 0;
+    right: 12px;
+    position:absolute;
+    font-size: 30px;
+    transition: 0.3s;
+    z-index: 999 !important;
+}
+.close:hover, .close:focus {
+    /* color: rgba(0, 0, 0, 0.349); */
+    opacity: 34.9%;
+    color: var(--blackBLACK);
+    text-decoration: none;
+    cursor: pointer;
+}
+.fa-xmark {
+    padding: 10px;
+    transition: 0.3s;
+}
+.fa-xmark:hover, .fa-xmark:focus {
+    transition: 0.3s;
+    animation: rotateXX 0.3s forwards;
+}
+
+
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+}
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 500px;
+    height:400px;
+    background: var(--colorPASblanc);
+    border-radius: 5px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    display: none;
+    opacity: 1;
+    z-index: 99 !important;
+}

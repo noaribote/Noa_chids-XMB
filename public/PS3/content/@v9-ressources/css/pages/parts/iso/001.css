@@ -1,0 +1,38 @@
+.posit-sect-games {
+    position: relative;
+    top: 250px;
+    z-index: 70;
+}
+
+.img-a-game23 {
+    width: 300px;
+    height: 165px;
+    border: 3px solid transparent;
+    box-shadow: 5px 5px 0px rgba(255, 255, 255, 0.567);
+    border-radius: 10px;
+    filter: grayscale(100%);
+    transition: opacity 0.3s ease, border 0.2s ease-in-out;
+    cursor: pointer;
+    pointer-events: visible;
+}
+
+.img-a-game23:hover {
+    cursor: pointer;
+    box-shadow: 0px 0px 0px black;
+    opacity: 1;
+    animation: zoom-in23 0.3s;
+    border: 3px solid white;
+}
+
+@keyframes zoom-in23 {
+    0% {
+        transform: scale(1); 
+    }
+    50% {
+        transform: scale(1.15); 
+    }
+    100% {
+        transform: scale(1); 
+    }
+}
+
