@@ -114,7 +114,7 @@ La barre de recherche interroge le site en `GET` avec le paramètre `search` et 
 ├── src/Models/BderCatalog.php        # Accès aux cartes centralisées et compte de titres
 ├── src/Models/ContentPageCatalog.php # Données des pages utilisant un modèle partagé
 ├── agents.refactorisation/           # Exemples de README fournis
-├── .wpc/                             # Ressources historiques conservées à la racine
+├── .wpc/                             # Site WPC (Without PC)
 ├── LICENSE                           # Licence MIT du dépôt
 ├── LICENSE.md                        # Conditions propres aux copies du site
 └── README.md
