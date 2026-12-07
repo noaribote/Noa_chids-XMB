@@ -130,7 +130,8 @@ Les chemins publics tels que `/PS3/index.php`, `/PS3/content/gtav.php` et `/app/
 
 ## Auteur et licences
 
-Projet créé par **Noa_chid**.
+Projet créé par **Noa_chid** alias RIBOTE--MORAL Noa : [Portfolio](https://www.noaribote.fr) · [GitHub](https://github.com/noaribote) · [LinkedIn](https://www.linkedin.com/in/ribote-noa)
+
 
 - Le dépôt est distribué sous licence [MIT](LICENSE).
 - [LICENSE.md](LICENSE.md) exige de conserver ses mentions sur les copies du site et indique que le site est public et gratuit; la vente du code source est autorisée. Ces conditions restent distinctes de la licence MIT du dépôt.
